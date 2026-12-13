@@ -39,11 +39,13 @@
       "@id": "https://docentelisto.github.io/espana/situacion-de-aprendizaje/#preguntas",
       "inLanguage": "es-ES",
       "mainEntity": [
-        {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El generador de esta página y el ejemplo son gratis, funcionan en tu navegador y no piden registro. El generador con IA que estamos preparando aún no está disponible: lo anunciaremos a quienes se apunten a la lista de espera, con sus condiciones."}},
-        {"@type": "Question", "name": "¿La IA va a sustituir al docente?", "acceptedAnswer": {"@type": "Answer", "text": "No. Generará un borrador que tú revisas, corriges y adaptas a tu grupo, a tu centro y al decreto de tu comunidad autónoma. Las decisiones pedagógicas son tuyas."}},
-        {"@type": "Question", "name": "¿Es una herramienta oficial?", "acceptedAnswer": {"@type": "Answer", "text": "No. Docente Listo es una herramienta independiente, un proyecto de Operadora Digital. No tenemos vínculo con el Ministerio de Educación ni con ninguna consejería. Citamos y enlazamos las fuentes oficiales para que las compruebes."}},
+        {"@type": "Question", "name": "¿Qué es una situación de aprendizaje?", "acceptedAnswer": {"@type": "Answer", "text": "El Real Decreto 157/2022 las define como situaciones y actividades que implican el despliegue por parte del alumnado de actuaciones asociadas a competencias clave y competencias específicas, y que contribuyen a su adquisición y desarrollo. En la práctica, conecta un reto y un producto final con competencias, criterios de evaluación y saberes básicos."}},
+        {"@type": "Question", "name": "¿Cómo hago mi situación de aprendizaje gratis aquí?", "acceptedAnswer": {"@type": "Answer", "text": "Rellena la identificación, el reto y los elementos curriculares que tengas y pulsa «Generar situación de aprendizaje». Lo que dejes vacío aparece con una orientación. Después la copias para pegarla en Word o Google Docs, o la guardas en PDF. Con «Probar con los datos del ejemplo» ves cómo queda."}},
+        {"@type": "Question", "name": "¿Es gratis de verdad? ¿Tengo que registrarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El generador de esta página y el ejemplo son gratis, funcionan en tu navegador y no piden registro ni correo. El generador con IA que estamos preparando aún no está disponible: lo anunciaremos a quienes se apunten a la lista de espera, con sus condiciones."}},
         {"@type": "Question", "name": "¿Me sirve para las oposiciones?", "acceptedAnswer": {"@type": "Answer", "text": "Te sirve para ordenar los elementos y comprobar que están conectados, pero no sustituye a las bases de tu convocatoria: extensión, formato, apartados obligatorios y forma de defensa los fija cada administración convocante."}},
-        {"@type": "Question", "name": "¿Guardáis lo que escribo en el formulario?", "acceptedAnswer": {"@type": "Answer", "text": "No. El generador funciona por completo en tu navegador y no envía lo que escribes a ningún servidor. Solo tenemos tu correo si nos mandas un correo para la lista de espera, y lo usamos únicamente para avisarte del lanzamiento."}},
+        {"@type": "Question", "name": "¿Es una herramienta oficial?", "acceptedAnswer": {"@type": "Answer", "text": "No. Docente Listo es una herramienta independiente, un proyecto de Operadora Digital. No tenemos vínculo con el Ministerio de Educación ni con ninguna consejería. Citamos y enlazamos las fuentes oficiales para que las compruebes."}},
+        {"@type": "Question", "name": "¿La IA va a sustituir al docente?", "acceptedAnswer": {"@type": "Answer", "text": "No. Generará un borrador que tú revisas, corriges y adaptas a tu grupo, a tu centro y al decreto de tu comunidad autónoma. Las decisiones pedagógicas son tuyas."}},
+        {"@type": "Question", "name": "¿Guardáis lo que escribo en el formulario?", "acceptedAnswer": {"@type": "Answer", "text": "No. El generador funciona por completo en tu navegador y no envía lo que escribes a ningún servidor. Solo tenemos tu correo si nos mandas un correo para la lista de espera, y lo usamos únicamente para avisarte del lanzamiento. Más información en Privacidad."}},
         {"@type": "Question", "name": "¿Por qué mi comunidad usa otros textos?", "acceptedAnswer": {"@type": "Answer", "text": "El Real Decreto 157/2022 fija las enseñanzas mínimas y cada administración educativa establece su propio currículo a partir de él, así que la redacción y el reparto por cursos pueden variar. Copia siempre los elementos del decreto de tu comunidad."}}
       ]
     }
@@ -149,39 +151,216 @@ footer a{color:var(--suave)}
   .sesion,.hoja table{break-inside:avoid}
   h2,h3,h4{break-after:avoid}
   a{color:#000;text-decoration:none}
+}@font-face{font-family:"Caveat";src:url("caveat-sub.woff2") format("woff2");font-weight:400 700;font-display:swap}
+/* ===== Estilo Docente Listo v2 (13/12/2026) ===== */
+:root{--dl-marino:#16133f;--dl-azul:#2563eb;--dl-azul-h:#1d4ed8;--dl-banda:#f5f7fb;--dl-borde:#e5e7eb;--dl-gris:#4b5563;--dl-texto:#374151;--dl-nar:#e85d3a}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:#fff;color:var(--dl-texto)}
+h1,h2,h3{color:var(--dl-marino)}
+h1{font-weight:800;letter-spacing:-.025em}
+h2{font-weight:800;letter-spacing:-.02em}
+[id]{scroll-margin-top:84px}
+.envoltura,.cont,.dl-in{max-width:1100px}
+.dl-in{margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--dl-marino);outline-offset:2px}
+/* bandas a todo el ancho */
+.dl-banda{background:var(--dl-banda);box-shadow:0 0 0 100vmax var(--dl-banda);clip-path:inset(0 -100vmax)}
+.dl-sec{padding:3.5rem 0}
+section.bloque{border-top:0;padding:3.5rem 0}
+main > section > h2:first-child,section.bloque > .cont > h2:first-child{margin-top:0}
+/* cabecera */
+.dl-cab{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--dl-borde)}
+.dl-cab-in{display:flex;align-items:center;gap:1rem;min-height:64px}
+.dl-logo{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.08rem;color:var(--dl-marino);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.dl-logo b{color:var(--dl-azul);font-weight:800}
+.dl-logo:hover{color:var(--dl-marino)}
+.dl-nav{display:flex;align-items:center;gap:1.3rem;margin-left:1.2rem;flex:1}
+.dl-nav-enl{color:var(--dl-texto);text-decoration:none;font-weight:600;font-size:.97rem}
+.dl-nav-enl:hover{color:var(--dl-azul)}
+.dl-menu{position:relative;background:none;border:0;padding:0;margin:0;border-radius:0}
+.dl-menu summary{list-style:none;cursor:pointer;color:var(--dl-texto);font-weight:600;font-size:.97rem;padding:.4rem 0;display:flex;align-items:center;gap:.35rem}
+.dl-menu summary::-webkit-details-marker{display:none}
+.dl-menu summary::after{content:"";width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:.15rem}
+.dl-menu[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.dl-menu ul{position:absolute;left:0;top:calc(100% + .5rem);min-width:290px;margin:0;padding:.4rem;list-style:none;background:#fff;border:1px solid var(--dl-borde);border-radius:12px;box-shadow:0 12px 32px rgba(22,19,63,.12)}
+.dl-menu li a{display:block;padding:.55rem .75rem;border-radius:8px;color:var(--dl-marino);text-decoration:none;font-weight:600;font-size:.96rem}
+.dl-menu li a span{color:var(--dl-gris);font-weight:400}
+.dl-menu li a:hover,.dl-menu li a[aria-current]{background:var(--dl-banda)}
+.dl-solo-movil{display:none}
+.dl-pildora{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;background:var(--dl-azul);color:#fff;border:0;border-radius:999px;padding:.7rem 1.35rem;font:inherit;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;min-height:44px;white-space:nowrap;box-shadow:0 1px 2px rgba(22,19,63,.15)}
+.dl-pildora:hover{background:var(--dl-azul-h);color:#fff}
+.dl-pildora.grande{font-size:1.1rem;padding:.95rem 1.9rem}
+.dl-sec-btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;background:var(--dl-marino);color:#fff;border-radius:10px;padding:.7rem 1.25rem;font-weight:700;text-decoration:none;min-height:44px}
+.dl-sec-btn:hover{background:#2a2566;color:#fff}
+.dl-cab-cta{margin-left:auto;font-size:.95rem;padding:.55rem 1.1rem}
+@media(max-width:720px){
+  .dl-nav{margin-left:.4rem;gap:.8rem}
+  .dl-nav-enl{display:none}
+  .dl-solo-movil{display:block;border-top:1px solid var(--dl-borde);margin-top:.3rem;padding-top:.3rem}
+  .dl-menu ul{position:fixed;left:12px;right:12px;top:64px;min-width:0}
 }
+@media(max-width:430px){
+  .dl-cab-in{gap:.5rem}
+  .dl-logo{font-size:1rem}.dl-logo-ico{width:24px;height:24px}
+  .dl-menu summary{font-size:0;gap:0}
+  .dl-cab .dl-in{padding:0 10px}.dl-cab-in{gap:.35rem}.dl-nav{margin-left:.2rem}
+  .dl-menu summary::before{content:"Formatos";font-size:.92rem}
+  .dl-cab-cta{font-size:.9rem;padding:.5rem .85rem}
+  .dl-cab-cta .dl-largo{display:none}
+  .dl-nav{margin-right:.5rem}
+  .dl-hero{padding-top:1.8rem}.dl-lead{font-size:1.02rem;margin-bottom:1.2rem}.dl-hero-acc{margin-bottom:1.6rem}
+}
+/* hero */
+.dl-hero{padding:3.6rem 0 0;text-align:center}
+.dl-ceja{display:inline-block;margin:0 0 .9rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dl-gris)}
+.dl-hero h1{font-size:clamp(2rem,5.2vw,3.35rem);line-height:1.08;margin:0 auto .9rem;max-width:20ch}
+.dl-micro{font-weight:700;color:var(--dl-marino);margin:0 0 .7rem;font-size:1.05rem}
+.dl-lead{font-size:1.13rem;color:var(--dl-gris);max-width:44rem;margin:0 auto 1.6rem}
+.dl-hero-acc{display:flex;flex-direction:column;align-items:center;gap:.6rem;margin:0 0 2.4rem}
+.dl-nota{font-size:.93rem;color:var(--dl-gris);margin:0}
+.dl-vista{margin:0 auto;max-width:620px;position:relative}
+.dl-marco{position:relative;background:#fff;border:1px solid var(--dl-borde);border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -2px 30px rgba(22,19,63,.08),0 1px 2px rgba(22,19,63,.06);padding:14px 14px 0;overflow:hidden;aspect-ratio:620/430}
+.dl-marco::before{content:"";display:block;height:10px;margin:0 0 12px;background:radial-gradient(circle,#d1d5db 4px,transparent 4.5px) 0 0/16px 10px repeat-x;width:48px}
+.dl-marco img{display:block;width:100%;height:auto;border-radius:6px 6px 0 0;border:1px solid #eef0f4}
+.dl-marco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff)}
+.dl-vista figcaption{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:2;background:#fff;border:1px solid var(--dl-borde);border-radius:999px;padding:.3rem .9rem;font-size:.86rem;color:var(--dl-gris);white-space:nowrap;box-shadow:0 2px 8px rgba(22,19,63,.08)}
+.dl-hero .aviso{margin:0 auto;max-width:none;text-align:center;background:none;border:0;border-top:1px solid var(--dl-borde);border-radius:0;padding:1rem 0 1.2rem;font-size:.92rem;color:var(--dl-gris)}
+.dl-hero .aviso strong{color:var(--dl-marino)}
+@media(max-width:560px){.dl-hero{padding-top:2.4rem}.dl-vista figcaption{white-space:normal;width:max-content;max-width:88%;text-align:center}.dl-marco{aspect-ratio:620/520}}
+/* pasos */
+.dl-pasos{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;grid-template-columns:1fr;gap:.8rem;counter-reset:paso}
+@media(min-width:760px){.dl-pasos{grid-template-columns:repeat(3,1fr);gap:1rem}}
+.dl-pasos li{counter-increment:paso;display:flex;gap:.85rem;align-items:flex-start;background:#fff;border:1px solid var(--dl-borde);border-radius:14px;padding:1rem 1.1rem;box-shadow:0 1px 3px rgba(22,19,63,.05)}
+.dl-pasos .dl-ico{flex:none;width:42px;height:42px;padding:9px;border-radius:12px;background:#eaf1ff;color:var(--dl-azul-h)}
+.dl-pasos b{display:block;color:var(--dl-marino);font-size:1.02rem;line-height:1.3}
+.dl-pasos b::before{content:counter(paso) ". "}
+.dl-pasos span{display:block;color:var(--dl-gris);font-size:.94rem;line-height:1.45;margin-top:.15rem}
+.dl-titulo-c{text-align:center;font-size:clamp(1.7rem,3.8vw,2.4rem);line-height:1.15;margin:0 auto .7rem;max-width:24ch}
+.dl-sub-c{text-align:center;color:var(--dl-gris);max-width:42rem;margin:0 auto 2rem;font-size:1.06rem}
+/* formulario: tarjeta blanca limpia */
+#herramienta form{background:#fff!important;background-image:none!important;border:1px solid var(--dl-borde);border-radius:16px;padding:1.6rem;box-shadow:0 4px 24px rgba(22,19,63,.06)}
+#herramienta > h2:first-child,#herramienta > .cont > h2:first-child{text-align:center;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+#herramienta > p,#herramienta > .cont > p{text-align:center;max-width:46rem;margin-left:auto;margin-right:auto;color:var(--dl-gris)}
+#herramienta fieldset{background:#fff;border:1px solid var(--dl-borde);border-radius:12px;padding:1rem 1.1rem 1.1rem}
+#herramienta legend{color:var(--dl-marino);font-weight:800}
+input[type=text],input[type=email],input[type=number],input[type=date],select,textarea{border:1px solid #6b7280;border-radius:10px}
+input:focus,select:focus,textarea:focus{border-color:var(--dl-azul)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--dl-azul);outline-offset:1px}
+@media(max-width:480px){#herramienta form{padding:1rem}#herramienta > h2:first-child,#herramienta > .cont > h2:first-child{text-align:center;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+#herramienta > p,#herramienta > .cont > p{text-align:center;max-width:46rem;margin-left:auto;margin-right:auto;color:var(--dl-gris)}
+#herramienta fieldset{padding:.8rem .8rem 1rem}}
+/* botones de la herramienta */
+#herramienta button,#herramienta .btn,a.boton,.dl-prod .btn{border-radius:999px}
+#herramienta button[type=submit],#herramienta button:not(.sec),#herramienta .btn:not(.sec),a.boton,.dl-prod a.btn:not(.sec){background:var(--dl-azul);border-color:var(--dl-azul);color:#fff}
+#herramienta button[type=submit]:hover,#herramienta button:not(.sec):hover,#herramienta .btn:not(.sec):hover,a.boton:hover{background:var(--dl-azul-h);border-color:var(--dl-azul-h)}
+#herramienta button.sec,#herramienta .btn.sec,.dl-prod button.sec,.dl-prod .btn.sec{background:#fff;color:var(--dl-marino);border-color:#9ca3af}
+#herramienta button.sec:hover,#herramienta .btn.sec:hover,.dl-prod button.sec:hover,.dl-prod .btn.sec:hover{background:var(--dl-banda);color:var(--dl-marino);border-color:var(--dl-marino)}
+button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-visible,.dl-sec-btn:focus-visible{outline:3px solid var(--dl-marino);outline-offset:3px}
+/* documento y ejemplo: hoja blanca, sin cuaderno */
+.hoja,.doc{background:#fff!important;background-image:none!important;border:1px solid var(--dl-borde);border-radius:14px;box-shadow:0 2px 14px rgba(22,19,63,.05)}
+.hoja{padding:1.6rem}
+@media(max-width:480px){.hoja{padding:1.1rem}}
+.ejemplo{border-left:1px solid var(--dl-borde)}
+.cuaderno{background-image:none}
+/* bloque de producto */
+.dl-prod{text-align:left}
+.dl-prod .dl-ceja{display:block;text-align:center}
+.dl-nota-mano{position:relative;max-width:900px;margin:2.2rem auto .4rem;height:64px}
+.dl-nota-mano p{position:absolute;left:4%;top:0;margin:0;font-family:"Caveat","Segoe Print","Bradley Hand","Chalkboard SE",cursive;font-size:1.6rem;font-weight:600;line-height:1.1;color:var(--dl-marino);transform:rotate(-3deg);white-space:nowrap}
+.dl-nota-mano svg{position:absolute;left:calc(4% + 30px);top:30px;width:70px;height:46px;color:var(--dl-marino)}
+@media(max-width:719px){.dl-cal .dl-agenda{min-height:0}.dl-cal.ia .dl-agenda{background:none}.dl-nota-mano{height:auto;margin-top:1.6rem;padding-bottom:2.6rem}.dl-nota-mano p{position:static;white-space:normal;text-align:center}.dl-nota-mano svg{left:50%;top:auto;bottom:0;transform:translateX(-50%) rotate(20deg);width:56px;height:38px}}
+.dl-comp{display:grid;grid-template-columns:1fr;gap:1.2rem;max-width:900px;margin:0 auto}
+@media(min-width:720px){.dl-comp{grid-template-columns:1fr 1fr}}
+.dl-cal{background:#fff;border:1px solid var(--dl-borde);border-radius:16px;box-shadow:0 4px 20px rgba(22,19,63,.06);padding:1.2rem 1.2rem 1rem;display:flex;flex-direction:column}
+.dl-cal h3{margin:0 0 .15rem;font-size:1.15rem;display:flex;align-items:center;gap:.5rem}
+.dl-cal h3 .dl-pt{width:.7rem;height:.7rem;border-radius:50%;background:var(--dl-azul);flex:none}
+.dl-cal.mano h3 .dl-pt{background:var(--dl-nar)}
+.dl-cal .dl-cal-sub{margin:0 0 .8rem;font-size:.9rem;color:var(--dl-gris)}
+.dl-agenda{list-style:none;margin:0;padding:6px 8px;border:1px solid #eef0f4;border-radius:10px;min-height:22.5rem;background:repeating-linear-gradient(#fff 0,#fff calc(2.75rem - 1px),#eef0f4 calc(2.75rem - 1px),#eef0f4 2.75rem);display:flex;flex-direction:column;gap:6px}
+.dl-agenda li{border-radius:8px;padding:.5rem .7rem;font-size:.93rem;font-weight:600;line-height:1.3;min-height:calc(2.75rem - 6px);display:flex;align-items:center}
+.dl-agenda .az{background:#eaf1ff;border-left:4px solid var(--dl-azul);color:#1e3a8a}
+.dl-agenda .na{background:#fdebe5;border-left:4px solid var(--dl-nar);color:#7c2d12}
+.dl-cal ul.dl-pros{list-style:none;margin:.9rem 0 0;padding:0;font-size:.95rem}
+.dl-pros li{padding:.25rem 0 .25rem 1.5rem;position:relative}
+.dl-pros li::before{content:"";position:absolute;left:.15rem;top:.62rem;width:.75rem;height:.4rem;border-left:2px solid var(--dl-azul);border-bottom:2px solid var(--dl-azul);transform:rotate(-45deg)}
+.dl-cal.mano .dl-pros li::before{width:.7rem;height:.7rem;top:.5rem;border:0;transform:none;background:linear-gradient(45deg,transparent 43%,var(--dl-nar) 43%,var(--dl-nar) 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,var(--dl-nar) 43%,var(--dl-nar) 57%,transparent 57%)}
+.dl-acc{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin:2rem 0 1rem}
+.dl-prod .dl-mas{max-width:640px;margin:0 auto;text-align:center;font-size:.95rem;color:var(--dl-gris)}
+.dl-prod .dl-mas p{margin:.4rem 0}
+.dl-prod .dl-mas .btn,.dl-prod .dl-mas button{font-size:.9rem;padding:.35rem .9rem;min-height:0;margin-left:.3rem}
+.dl-pasos-prox li{background:transparent;border:2px dashed #c7cdd8;box-shadow:none}
+.dl-pasos-prox .dl-ico{background:#fff;border:1px solid var(--dl-borde)}
+.dl-prox{display:inline-block;font-style:normal;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1e3a8a;background:#eaf1ff;border-radius:999px;padding:.1rem .55rem;margin:0 0 .3rem}
+.dl-cal h3 .dl-cuando{font-size:.85rem;font-weight:600;color:var(--dl-gris)}
+.dl-cal h3{flex-wrap:wrap}
+/* FAQ */
+.dl-faq h2{text-align:center;font-size:clamp(1.7rem,3.8vw,2.4rem);margin:0 0 1.8rem}
+.dl-faq .dl-acordeon{max-width:780px;margin:0 auto;border-top:1px solid var(--dl-borde)}
+.dl-faq details{background:none;border:0;border-bottom:1px solid var(--dl-borde);border-radius:0;margin:0;padding:0}
+.dl-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem .2rem;font-weight:700;color:var(--dl-marino);font-size:1.06rem}
+.dl-faq summary::-webkit-details-marker{display:none}
+.dl-faq summary::after{content:"+";flex:none;font-size:1.5rem;font-weight:400;line-height:1;color:var(--dl-gris)}
+.dl-faq details[open] summary::after{content:"−"}
+.dl-faq details p{margin:0 .2rem 1.1rem;color:var(--dl-texto)}
+.dl-faq .aviso{max-width:780px;margin:1.6rem auto 0}
+/* pie */
+.dl-pie{background:#fff;border-top:1px solid var(--dl-borde);padding:3rem 0 1.5rem;margin-top:0;font-size:.95rem;color:var(--dl-gris)}
+.dl-pie-cols{display:grid;grid-template-columns:1fr;gap:1.6rem}
+@media(min-width:760px){.dl-pie-cols{grid-template-columns:1.4fr 1.3fr 1fr .8fr}}
+.dl-pie h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dl-marino);margin:0 0 .7rem}
+.dl-pie ul{list-style:none;margin:0;padding:0}
+.dl-pie li{margin:.4rem 0}
+.dl-pie a{color:var(--dl-gris);text-decoration:none}
+.dl-pie a:hover{color:var(--dl-azul);text-decoration:underline}
+.dl-pie .dl-logo{color:var(--dl-marino)}
+.dl-pie-marca p{margin:.7rem 0 0;max-width:26ch}
+.dl-pie-baja{border-top:1px solid var(--dl-borde);margin-top:2rem;padding-top:1.1rem;font-size:.9rem}
+.dl-pie-baja p{margin:.2rem 0}
+.dl-pie-baja a{text-decoration:underline}
+@media print{.dl-cab,.dl-pie,.dl-hero,.dl-prod,.dl-pasos,.dl-faq{display:none!important}.dl-banda{box-shadow:none;background:none}#herramienta form{box-shadow:none}.hoja,.doc{border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}}
 </style>
+<script>window.goatcounter={path:function(p){return location.host+p}}</script>
 <script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
-<header class="top">
-  <div class="cont">
-    <a class="marca" href="/">Docente Listo <span>· Planificador docente</span></a>
-    <a class="btn peq sec" href="#lista">Lista de espera</a>
+<header class="dl-cab">
+  <div class="dl-in dl-cab-in">
+    <a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
+    <nav class="dl-nav" aria-label="Principal">
+      <details class="dl-menu">
+        <summary>Herramientas gratis</summary>
+        <ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM <span>· México</span></a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje <span>· Perú</span></a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica <span>· Argentina</span></a></li><li><a href="/espana/situacion-de-aprendizaje/" aria-current="page">Situación de aprendizaje <span>· España</span></a></li><li class="dl-solo-movil"><a href="#lista">Lista de espera</a></li></ul>
+      </details>
+      <a class="dl-nav-enl" href="#lista">Lista de espera</a>
+    </nav>
+    <a class="dl-pildora dl-cab-cta" href="#herramienta"><span>Empezar<span class="dl-largo"> gratis</span></span> <span aria-hidden="true">→</span></a>
   </div>
 </header>
 
 <main id="contenido">
-<div class="cont hero">
-  <span class="etiqueta">Para docentes de España · LOMLOE</span>
-  <h1>Situación de aprendizaje: genera tu plantilla gratis y consulta un ejemplo completo de Primaria</h1>
-  <p class="lead">Rellena los datos y obtén una situación de aprendizaje con todos sus elementos conectados: reto y producto final, competencias clave y descriptores operativos, competencias específicas, criterios de evaluación, saberes básicos, secuencia de actividades, DUA, recursos, agrupamientos y evaluación. Lista para copiar o guardar en PDF; lo que dejes vacío aparece con una orientación.</p>
-  <p class="aviso"><strong>Herramienta independiente, no oficial.</strong> Revisa siempre el resultado con la normativa de tu centro y de tu comunidad autónoma.</p>
-  <ul class="indice no-imprimir" aria-label="En esta página">
-    <li><a href="#herramienta">Generador</a></li>
-    <li><a href="#ejemplo">Ejemplo completo</a></li>
-    <li><a href="#que-es">Qué es y qué elementos lleva</a></li>
-    <li><a href="#oposiciones">Oposiciones</a></li>
-    <li><a href="#lista">Lista de espera</a></li>
-    <li><a href="#preguntas">Preguntas frecuentes</a></li>
-  </ul>
-</div>
+<section class="dl-hero dl-banda" aria-labelledby="t-h1"><div class="cont">
+    <p class="dl-ceja">Plantilla gratis para docentes de España · LOMLOE</p>
+    <h1 id="t-h1">Generador de situación de aprendizaje gratis</h1>
+    <p class="dl-micro">Sin registro. Sin correo. 100&nbsp;% gratis.</p>
+    <p class="dl-lead">Rellena los datos y obtén la situación de aprendizaje con reto, competencias clave y específicas, criterios, saberes básicos, actividades, DUA y evaluación conectados. Cópiala o guárdala en PDF.</p>
+    <div class="dl-hero-acc">
+      <a class="dl-pildora grande" href="#herramienta">Empezar <span aria-hidden="true">→</span></a>
+      <p class="dl-nota">Funciona en tu navegador: lo que escribes no sale de tu ordenador.</p>
+    </div>
+    <figure class="dl-vista">
+      <div class="dl-marco"><picture><source type="image/webp" srcset="preview.webp"><img src="preview.png" width="880" height="1100" alt="Vista previa de una situación de aprendizaje generada con el ejemplo «Detectives del agua» de 4.º de Primaria: título, ficha de identificación en tabla y justificación." loading="eager" fetchpriority="high" decoding="async"></picture></div>
+      <figcaption>Vista previa: así queda con el ejemplo de 4.º de Primaria</figcaption>
+    </figure>
+    <p class="aviso"><strong>Herramienta independiente, no oficial.</strong> Revisa siempre el resultado con la normativa de tu centro y de tu comunidad autónoma.</p>
+  </div></section>
 
 <section class="bloque" id="herramienta" aria-labelledby="t-herramienta">
 <div class="cont">
   <h2 id="t-herramienta">Plantilla de situación de aprendizaje: generador gratis</h2>
   <p>Funciona en tu navegador: lo que escribes no sale de tu ordenador. En los campos de lista, escribe <strong>un elemento por línea</strong>. En Primaria, al marcar un descriptor operativo se inserta su texto oficial del Real Decreto 157/2022.</p>
+  <ol class="dl-pasos" aria-label="Cómo funciona"><li><svg class="dl-ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17"/></svg><div><b>Eliges etapa, curso y área</b><span>En Primaria, los descriptores se insertan con su texto oficial.</span></div></li><li><svg class="dl-ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg><div><b>Completas los apartados</b><span>Lo que dejes vacío aparece con una orientación.</span></div></li><li><svg class="dl-ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M12 10.5v6.5M9 14l3 3 3-3"/></svg><div><b>Copias o guardas en PDF</b><span>Pégala en Word o Google Docs, o imprímela.</span></div></li></ol>
   <form id="form-sa" class="panel no-imprimir" novalidate>
     <fieldset>
       <legend>1. Identificación</legend>
@@ -288,7 +467,7 @@ footer a{color:var(--suave)}
 </div>
 </section>
 
-<section class="bloque" id="ejemplo" aria-labelledby="t-ejemplo">
+<section class="bloque dl-banda" id="ejemplo" aria-labelledby="t-ejemplo">
 <div class="cont">
   <h2 id="t-ejemplo">Situación de aprendizaje: ejemplo completo de 4.º de Primaria</h2>
   <p><strong>Ejemplo orientativo.</strong> Los textos de competencias específicas, criterios, saberes y descriptores están copiados del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296">Real Decreto 157/2022</a> (enseñanzas mínimas, segundo ciclo). Tu comunidad autónoma puede tener otra redacción o repartir los criterios por cursos: sustitúyelos por los de tu decreto.</p>
@@ -400,9 +579,32 @@ footer a{color:var(--suave)}
 </div>
 </section>
 
-<section class="bloque" id="que-es" aria-labelledby="t-que-es">
+<section id="lista" class="dl-prod bloque dl-sec" aria-labelledby="t-lista"><div class="cont">
+    <p class="dl-ceja">En preparación · lista de espera</p>
+    <h2 id="t-lista" class="dl-titulo-c">¿Y si la IA te hace el borrador?</h2>
+    <p class="dl-sub-c">Estamos preparando un generador con IA que redacta el borrador de tu situación de aprendizaje con sus elementos curriculares conectados. Aún no está disponible: si quieres probarlo gratis cuando esté listo, apúntate a la lista de espera.</p>
+    <ol class="dl-pasos dl-pasos-prox" aria-label="Cómo funcionará el generador con IA"><li><svg class="dl-ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17"/></svg><div><em class="dl-prox">Próximamente</em><b>Elegirás curso y tema</b><span>Con tu etapa, tu área y tu reto.</span></div></li><li><svg class="dl-ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M18.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg><div><em class="dl-prox">Próximamente</em><b>La IA redactará el borrador</b><span>Con competencias, criterios y saberes conectados.</span></div></li><li><svg class="dl-ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 14l2 2 4-4"/></svg><div><em class="dl-prox">Próximamente</em><b>Lo revisarás y lo descargarás</b><span>Tú ajustarás, decidirás y lo guardarás.</span></div></li></ol>
+    <div class="dl-nota-mano" aria-hidden="true"><p>Cuando esté listo: el trabajo pesado, hecho</p><svg viewBox="0 0 70 46" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4 C 10 26, 30 38, 60 36"/><path d="M50 29 L61 36 L50 42"/></svg></div>
+    <div class="dl-comp">
+      <div class="dl-cal ia"><h3><span class="dl-pt" aria-hidden="true"></span>Con Docente Listo <span class="dl-cuando">(cuando esté disponible)</span></h3><p class="dl-cal-sub">Generador con IA, en preparación</p><ol class="dl-agenda"><li class="az">Elegirías curso y tema</li><li class="az">Revisarías y ajustarías el borrador</li></ol><ul class="dl-pros"><li>Empezarías con un borrador completo</li><li>Conectará los elementos curriculares</li><li>Tú seguirías decidiendo</li></ul></div>
+      <div class="dl-cal mano"><h3><span class="dl-pt" aria-hidden="true"></span>Hacerlo a mano</h3><p class="dl-cal-sub">Lo que hoy haces tú solo</p><ol class="dl-agenda"><li class="na">Buscar el decreto de tu comunidad</li><li class="na">Copiar competencias y criterios</li><li class="na">Conectar saberes y descriptores</li><li class="na">Redactar las actividades</li><li class="na">Pensar el DUA y la evaluación</li><li class="na">Dar formato al documento</li><li class="na">Revisar y corregir</li></ol><ul class="dl-pros"><li>Empiezas de cero</li><li>Buscas los textos oficiales</li><li>Das formato a mano</li></ul></div>
+    </div>
+    <div class="dl-acc">
+      <a class="dl-pildora grande" id="l-mailto" href="mailto:situacionfacil.es@gmail.com?subject=Lista%20de%20espera%20%E2%80%94%20Docente%20Listo%20%C2%B7%20Situaci%C3%B3n%20de%20aprendizaje%20(Espa%C3%B1a)&amp;body=Hola%2C%20quiero%20que%20me%20avis%C3%A9is%20cuando%20est%C3%A9%20listo%20el%20generador%20con%20IA%20de%20situaciones%20de%20aprendizaje%20para%20Espa%C3%B1a.%0A%0A(Puedes%20a%C3%B1adir%20tu%20nivel%2C%20grado%20o%20lo%20que%20m%C3%A1s%20te%20ayudar%C3%ADa.)">Avisarme cuando esté listo <span aria-hidden="true">→</span></a>
+      <a class="dl-sec-btn" href="#ejemplo">Ver el ejemplo completo</a>
+    </div>
+    <div class="dl-mas">
+      <p>¿No se abre tu correo? Escríbenos a <strong>situacionfacil.es@gmail.com</strong> con el asunto «Lista de espera España».</p>
+      <p><button type="button" class="btn sec peq" id="l-copiar">Copiar dirección</button></p>
+      <p class="estado ok" id="l-estado" role="status" aria-live="polite"></p>
+      <p class="nota-priv">Usaremos tu correo solo para avisarte del lanzamiento de esta herramienta. Puedes pedir la baja cuando quieras respondiendo «baja». Más información en la <a href="https://operadoradigital.es/privacidad.html#lista-de-espera">política de privacidad</a>.</p>
+    </div>
+  </div></section>
+
+<section class="bloque dl-banda" id="que-es" aria-labelledby="t-que-es">
 <div class="cont">
   <h2 id="t-que-es">Qué es una situación de aprendizaje y qué elementos lleva</h2>
+    <p>Esta plantilla genera una situación de aprendizaje con todos sus elementos conectados: reto y producto final, competencias clave y descriptores operativos, competencias específicas, criterios de evaluación, saberes básicos, secuencia de actividades, DUA, recursos, agrupamientos y evaluación. Lista para copiar o guardar en PDF; lo que dejes vacío aparece con una orientación.</p>
   <p>El <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296#a2">artículo 2 del Real Decreto 157/2022</a>, que establece la ordenación y las enseñanzas mínimas de la Educación Primaria, define las situaciones de aprendizaje como:</p>
   <p class="cita">«situaciones y actividades que implican el despliegue por parte del alumnado de actuaciones asociadas a competencias clave y competencias específicas y que contribuyen a la adquisición y desarrollo de las mismas.»</p>
   <p>Según el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296#a1-2">artículo 10</a>, el equipo docente las planifica «en los términos que dispongan las administraciones educativas», y el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296#ai-3">anexo III</a> ofrece orientaciones para su diseño: deben estar bien contextualizadas, estar compuestas por tareas de creciente complejidad, partir de objetivos claros que integren diversos saberes básicos, favorecer distintos agrupamientos, incluir producción e interacción oral y recursos auténticos, y fomentar aspectos como el interés común, la sostenibilidad o la convivencia democrática. El mismo anexo las relaciona con los principios del Diseño Universal para el Aprendizaje.</p>
@@ -419,7 +621,7 @@ footer a{color:var(--suave)}
 </div>
 </section>
 
-<section class="bloque" id="oposiciones" aria-labelledby="t-opos">
+<section class="bloque dl-banda" id="oposiciones" aria-labelledby="t-opos">
 <div class="cont">
   <h2 id="t-opos">Situación de aprendizaje para oposiciones: qué se suele mirar en la defensa</h2>
   <p>La norma estatal de ingreso es el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-4372#a21">Real Decreto 276/2007, artículo 21</a>. Para la prueba de aptitud pedagógica prevé la presentación de una programación didáctica y la preparación y exposición oral de una unidad didáctica. La programación debe especificar «los objetivos, contenidos, criterios de evaluación y metodología, así como a la atención al alumnado con necesidad específica de apoyo educativo», y en la unidad didáctica «deberán concretarse los objetivos de aprendizaje que se persiguen con ella, sus contenidos, las actividades de enseñanza y aprendizaje que se van a plantear en el aula y sus procedimientos de evaluación». La programación se presenta y defiende «de acuerdo con los términos que fijen las respectivas convocatorias».</p>
@@ -436,36 +638,39 @@ footer a{color:var(--suave)}
 </div>
 </section>
 
-<section class="bloque" id="lista" aria-labelledby="t-lista">
-<div class="cont lista-form">
-  <h2 id="t-lista">Lista de espera</h2>
-  <p>Estamos preparando un generador con IA que redacta el borrador de tu situación de aprendizaje completa, con sus elementos curriculares conectados, en minutos. Si quieres probarlo gratis cuando esté listo, mándanos un correo y te avisamos.</p>
-  <div class="panel">
-    <p><a class="btn" id="l-mailto" href="mailto:situacionfacil.es@gmail.com?subject=Lista%20de%20espera%20%E2%80%94%20Docente%20Listo%20%C2%B7%20Situaci%C3%B3n%20de%20aprendizaje%20(Espa%C3%B1a)&amp;body=Hola%2C%20quiero%20que%20me%20avis%C3%A9is%20cuando%20est%C3%A9%20listo%20el%20generador%20con%20IA%20de%20situaciones%20de%20aprendizaje%20para%20Espa%C3%B1a.%0A%0A(Puedes%20a%C3%B1adir%20tu%20nivel%2C%20grado%20o%20lo%20que%20m%C3%A1s%20te%20ayudar%C3%ADa.)">Avisarme cuando esté listo</a></p>
-    <p>¿No se abre tu correo? Escríbenos a <strong>situacionfacil.es@gmail.com</strong> con el asunto «Lista de espera España».</p>
-    <p><button type="button" class="btn sec peq" id="l-copiar">Copiar dirección</button></p>
-    <p class="estado ok" id="l-estado" role="status" aria-live="polite"></p>
-    <p class="nota-priv">Usaremos tu correo solo para avisarte del lanzamiento de esta herramienta. Puedes pedir la baja cuando quieras respondiendo «baja». Más información en la <a href="https://operadoradigital.es/privacidad.html#lista-de-espera">política de privacidad</a>.</p>
-  </div>
-</div>
-</section>
 
-<section class="bloque" id="preguntas" aria-labelledby="t-preguntas">
+<section class="bloque dl-faq" id="preguntas" aria-labelledby="t-preguntas">
 <div class="cont">
   <h2 id="t-preguntas">Preguntas frecuentes</h2>
-  <details><summary>¿Es gratis?</summary><p>Sí. El generador de esta página y el ejemplo son gratis, funcionan en tu navegador y no piden registro. El generador con IA que estamos preparando aún no está disponible: lo anunciaremos a quienes se apunten a la lista de espera, con sus condiciones.</p></details>
-  <details><summary>¿La IA va a sustituir al docente?</summary><p>No. Generará un borrador que tú revisas, corriges y adaptas a tu grupo, a tu centro y al decreto de tu comunidad autónoma. Las decisiones pedagógicas son tuyas.</p></details>
-  <details><summary>¿Es una herramienta oficial?</summary><p>No. Docente Listo es una herramienta independiente, un proyecto de Operadora Digital. No tenemos vínculo con el Ministerio de Educación ni con ninguna consejería. Citamos y enlazamos las fuentes oficiales para que las compruebes.</p></details>
-  <details><summary>¿Me sirve para las oposiciones?</summary><p>Te sirve para ordenar los elementos y comprobar que están conectados, pero no sustituye a las bases de tu convocatoria: extensión, formato, apartados obligatorios y forma de defensa los fija cada administración convocante.</p></details>
-  <details><summary>¿Guardáis lo que escribo en el formulario?</summary><p>No. El generador funciona por completo en tu navegador y no envía lo que escribes a ningún servidor. Solo tenemos tu correo si nos mandas un correo para la lista de espera, y lo usamos únicamente para avisarte del lanzamiento. Más información en <a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a>.</p></details>
-  <details><summary>¿Por qué mi comunidad usa otros textos?</summary><p>El Real Decreto 157/2022 fija las enseñanzas mínimas y cada administración educativa establece su propio currículo a partir de él, así que la redacción y el reparto por cursos pueden variar. Copia siempre los elementos del decreto de tu comunidad.</p></details>
-  <p class="aviso" style="margin-top:1.2rem"><strong>Herramienta independiente, no oficial.</strong> Revisa siempre el resultado con la normativa de tu centro y de tu comunidad autónoma.</p>
+  <div class="dl-acordeon">
+    <details><summary>¿Qué es una situación de aprendizaje?</summary><p>El Real Decreto 157/2022 las define como situaciones y actividades que implican el despliegue por parte del alumnado de actuaciones asociadas a competencias clave y competencias específicas, y que contribuyen a su adquisición y desarrollo. En la práctica, conecta un reto y un producto final con competencias, criterios de evaluación y saberes básicos.</p></details>
+      <details><summary>¿Cómo hago mi situación de aprendizaje gratis aquí?</summary><p>Rellena la identificación, el reto y los elementos curriculares que tengas y pulsa «Generar situación de aprendizaje». Lo que dejes vacío aparece con una orientación. Después la copias para pegarla en Word o Google Docs, o la guardas en PDF. Con «Probar con los datos del ejemplo» ves cómo queda.</p></details>
+      <details><summary>¿Es gratis de verdad? ¿Tengo que registrarme?</summary><p>Sí. El generador de esta página y el ejemplo son gratis, funcionan en tu navegador y no piden registro ni correo. El generador con IA que estamos preparando aún no está disponible: lo anunciaremos a quienes se apunten a la lista de espera, con sus condiciones.</p></details>
+      <details><summary>¿Me sirve para las oposiciones?</summary><p>Te sirve para ordenar los elementos y comprobar que están conectados, pero no sustituye a las bases de tu convocatoria: extensión, formato, apartados obligatorios y forma de defensa los fija cada administración convocante.</p></details>
+      <details><summary>¿Es una herramienta oficial?</summary><p>No. Docente Listo es una herramienta independiente, un proyecto de Operadora Digital. No tenemos vínculo con el Ministerio de Educación ni con ninguna consejería. Citamos y enlazamos las fuentes oficiales para que las compruebes.</p></details>
+      <details><summary>¿La IA va a sustituir al docente?</summary><p>No. Generará un borrador que tú revisas, corriges y adaptas a tu grupo, a tu centro y al decreto de tu comunidad autónoma. Las decisiones pedagógicas son tuyas.</p></details>
+      <details><summary>¿Guardáis lo que escribo en el formulario?</summary><p>No. El generador funciona por completo en tu navegador y no envía lo que escribes a ningún servidor. Solo tenemos tu correo si nos mandas un correo para la lista de espera, y lo usamos únicamente para avisarte del lanzamiento. Más información en <a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a>.</p></details>
+      <details><summary>¿Por qué mi comunidad usa otros textos?</summary><p>El Real Decreto 157/2022 fija las enseñanzas mínimas y cada administración educativa establece su propio currículo a partir de él, así que la redacción y el reparto por cursos pueden variar. Copia siempre los elementos del decreto de tu comunidad.</p></details>
+  </div>
+  <p class="aviso"><strong>Herramienta independiente, no oficial.</strong> Revisa siempre el resultado con la normativa de tu centro y de tu comunidad autónoma.</p>
 </div>
 </section>
 </main>
 
-<footer>
-  <div class="cont">© Docente Listo · un proyecto de <a href="https://operadoradigital.es/">Operadora Digital</a> · <a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a> · <a href="https://operadoradigital.es/privacidad.html">Privacidad</a></div>
+<footer class="dl-pie">
+  <div class="dl-in">
+    <div class="dl-pie-cols">
+      <div class="dl-pie-marca"><a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
+        <p>Formatos gratis de planificación docente para México, Perú, Argentina y España.</p></div>
+      <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li><li><a href="/espana/situacion-de-aprendizaje/">Situación de aprendizaje (España)</a></li></ul></div>
+      <div><h2>Docente Listo</h2><ul><li><a href="#lista">Lista de espera</a></li><li><a href="#ejemplo">Ejemplo completo</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li><li><a href="/">Todos los países</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a></li><li><a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a></li></ul></div>
+    </div>
+    <div class="dl-pie-baja">
+      <p>© 2026 Docente Listo · un proyecto de <a href="https://operadoradigital.es/">Operadora Digital</a></p>
+      <p>Herramienta independiente, no oficial. Revisa siempre el resultado con la normativa de tu centro y de tu comunidad autónoma.</p>
+    </div>
+  </div>
 </footer>
 
 <script>
@@ -690,5 +895,11 @@ footer a{color:var(--suave)}
 })();
 </script>
 <script>document.getElementById('form-sa').addEventListener('reset',function(){var r=document.getElementById('resultado'),d=document.getElementById('doc');if(r)r.hidden=true;if(d)d.innerHTML='';document.documentElement.classList.remove('hay-doc');});</script>
+<script>
+(function(){var m=document.querySelector(".dl-menu");if(!m)return;
+document.addEventListener("click",function(e){if(m.open&&!m.contains(e.target))m.open=false;});
+m.addEventListener("focusout",function(e){if(m.open&&!m.contains(e.relatedTarget))m.open=false;});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus();}});})();
+</script>
 </body>
 </html>
