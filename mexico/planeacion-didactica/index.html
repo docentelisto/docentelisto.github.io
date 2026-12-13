@@ -807,7 +807,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
     $("r-estado").textContent = "";
     $("doc").focus();
     $("resultado").scrollIntoView({behavior:"smooth", block:"start"});
-    if(window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:"generar-planeacion-mx", title:"Generar planeación", event:true}); }
+    if(window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:location.host+"/generar-planeacion-mx", title:"Generar planeación", event:true}); }
   });
 
   $("f-plan").addEventListener("reset", function(){
@@ -881,7 +881,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
   var cuerpo = "Hola, quiero que me avisen cuando esté listo el generador con IA de Docente Listo para México.\n\n(Puedes añadir tu nivel, grado o lo que más te ayudaría.)";
   $("l-mailto").href = "mailto:" + DIR + "?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
   $("l-mailto").addEventListener("click", function(){
-    window.goatcounter && window.goatcounter.count({path:"lista-planeacion-didactica-mx", title:"Clic lista de espera", event:true});
+    window.goatcounter && window.goatcounter.count({path:location.host+"/lista-planeacion-didactica-mx", title:"Clic lista de espera", event:true});
   });
   $("l-copiar").addEventListener("click", function(){
     copiarTexto(DIR).then(function(){

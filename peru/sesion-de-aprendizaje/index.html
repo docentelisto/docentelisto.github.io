@@ -801,7 +801,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
     $("r-estado").textContent = "";
     $("doc").focus();
     $("resultado").scrollIntoView({behavior:"smooth", block:"start"});
-    if(window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:"generar-sesion-pe", title:"Generar sesión", event:true}); }
+    if(window.goatcounter && window.goatcounter.count){ window.goatcounter.count({path:location.host+"/generar-sesion-pe", title:"Generar sesión", event:true}); }
   });
   $("f-ses").addEventListener("reset", function(){
     setTimeout(function(){ ultimo = null; $("resultado").hidden = true; $("doc").innerHTML = ""; $("r-estado").textContent = ""; document.documentElement.classList.remove("hay-doc"); actualizarCiclo(); pintarAreas(); sumarTiempos(); $("f-estado").textContent = "Formato vacío."; }, 0);
@@ -859,7 +859,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
   var cuerpo = "Hola, quiero que me avisen cuando esté listo el generador con IA de Docente Listo para Perú.\n\n(Puedes añadir tu nivel, grado o lo que más te ayudaría.)";
   $("l-mailto").href = "mailto:" + DIR + "?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
   $("l-mailto").addEventListener("click", function(){
-    window.goatcounter && window.goatcounter.count({path:"lista-sesion-de-aprendizaje-pe", title:"Clic lista de espera", event:true});
+    window.goatcounter && window.goatcounter.count({path:location.host+"/lista-sesion-de-aprendizaje-pe", title:"Clic lista de espera", event:true});
   });
   $("l-copiar").addEventListener("click", function(){
     copiarTexto(DIR).then(function(){
