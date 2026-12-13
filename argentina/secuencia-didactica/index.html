@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secuencia didáctica: generador gratis y ejemplo completo</title>
+<meta name="description" content="Armá tu secuencia didáctica gratis: generador con fundamentación, propósitos, objetivos, NAP, clases con inicio, desarrollo y cierre, y evaluación. Con ejemplo.">
+<link rel="canonical" href="https://docentelisto.github.io/argentina/secuencia-didactica/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Docente Listo">
+<meta property="og:title" content="Secuencia didáctica: generador gratis y ejemplo completo">
+<meta property="og:description" content="Completá los datos y obtené la estructura de tu secuencia didáctica lista para copiar o imprimir, con un ejemplo completo de 2.º grado.">
+<meta property="og:url" content="https://docentelisto.github.io/argentina/secuencia-didactica/">
+<meta property="og:image" content="https://docentelisto.github.io/argentina/secuencia-didactica/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Docente Listo: generador gratis de secuencia didáctica">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://docentelisto.github.io/argentina/secuencia-didactica/og.png">
+<meta name="theme-color" content="#1d4ed8">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://docentelisto.github.io/argentina/secuencia-didactica/#pagina",
+      "url": "https://docentelisto.github.io/argentina/secuencia-didactica/",
+      "name": "Secuencia didáctica: generador gratis y ejemplo completo",
+      "description": "Generador gratuito de secuencias didácticas para docentes de Argentina, con ejemplo completo y explicación de los apartados, los NAP y los diseños curriculares jurisdiccionales.",
+      "inLanguage": "es-AR",
+      "isPartOf": {"@type": "WebSite", "name": "Docente Listo", "url": "https://docentelisto.github.io/"},
+      "publisher": {"@type": "Organization", "name": "Operadora Digital", "url": "https://operadoradigital.es/"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://docentelisto.github.io/argentina/secuencia-didactica/#preguntas",
+      "inLanguage": "es-AR",
+      "mainEntity": [
+        {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El generador de esta página y el ejemplo son gratis y funcionan en tu navegador, sin registro. El generador con IA que estamos preparando todavía no existe: cuando esté listo lo vamos a anunciar a quienes se anoten en la lista de espera, con sus condiciones."}},
+        {"@type": "Question", "name": "¿La IA va a reemplazar al docente?", "acceptedAnswer": {"@type": "Answer", "text": "No. La idea es que genere un borrador que vos revisás, corregís y adaptás a tu grupo, a tu institución y al diseño curricular de tu jurisdicción. La decisión pedagógica es tuya."}},
+        {"@type": "Question", "name": "¿Es una herramienta oficial?", "acceptedAnswer": {"@type": "Answer", "text": "No. Docente Listo es una herramienta independiente, un proyecto de Operadora Digital. No estamos vinculados al Ministerio de Educación de la Nación, al Consejo Federal de Educación ni a ningún ministerio provincial. Citamos las fuentes oficiales con enlace para que las consultes."}},
+        {"@type": "Question", "name": "¿Sirve para nivel inicial y para primaria?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Podés elegir nivel inicial, primaria o secundaria; el documento cambia algunas orientaciones (por ejemplo, sala o grado). Los apartados son los habituales, pero cada institución y cada jurisdicción puede pedir otro formato: revisalo antes de entregar."}},
+        {"@type": "Question", "name": "¿Guardan lo que escribo en el formulario?", "acceptedAnswer": {"@type": "Answer", "text": "No. El generador funciona entero en tu navegador y no envía lo que escribís a ningún servidor. Solo tenemos tu correo si nos mandás un correo para la lista de espera, y lo usamos únicamente para avisarte del lanzamiento."}},
+        {"@type": "Question", "name": "¿Qué diferencia hay entre secuencia didáctica y planificación anual?", "acceptedAnswer": {"@type": "Answer", "text": "La planificación anual organiza todo el año de un área o grado: qué contenidos se enseñan y en qué orden. La secuencia didáctica desarrolla un tramo concreto de esa planificación en varias clases encadenadas, con sus actividades y su evaluación."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--azul:#1d4ed8;--azul-osc:#1e3a8a;--azul-claro:#eef2ff;--tinta:#1f2937;--suave:#4b5563;--papel:#ffffff;--fondo:#f6f6f1;--linea:#d7dbe3;--renglon:#e3e9f7;--margen:#e8b4b4;--ok:#166534;--error:#991b1b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--azul)}
+a:hover{color:var(--azul-osc)}
+:focus-visible{outline:3px solid #1e3a8a;outline-offset:2px}
+.salto{position:absolute;left:-9999px;top:0;background:#fff;padding:.5rem 1rem;z-index:10}
+.salto:focus{left:1rem;top:1rem}
+.cont{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{background:#fff;border-bottom:1px solid var(--linea)}
+header.top .cont{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.marca{font-weight:700;color:var(--tinta);text-decoration:none;letter-spacing:-.01em}
+.marca span{color:var(--azul)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;background:var(--azul);color:#fff;border:2px solid var(--azul);border-radius:8px;padding:.6rem 1.1rem;font-family:inherit;font-weight:600;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--azul-osc);border-color:var(--azul-osc);color:#fff}
+.btn.sec{background:#fff;color:var(--azul)}
+.btn.sec:hover{background:var(--azul-claro);color:var(--azul-osc)}
+.btn.peq{padding:.45rem .9rem;font-size:.95rem}
+h1,h2,h3{line-height:1.2;letter-spacing:-.015em;color:#111827}
+h1{font-size:clamp(1.9rem,4.4vw,2.7rem);margin:0 0 .8rem}
+h2{font-size:clamp(1.45rem,3vw,1.85rem);margin:0 0 .8rem}
+h3{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.hero{padding-top:2.6rem;padding-bottom:1.6rem}
+.hero p.lead{font-size:1.15rem;color:var(--suave);max-width:62ch;margin:0 0 1rem}
+.aviso{border-left:4px solid var(--azul);background:#fff;padding:.75rem 1rem;border-radius:0 8px 8px 0;max-width:70ch;font-size:.98rem}
+section.bloque{padding:2.2rem 0;border-top:1px solid var(--linea)}
+.panel{background:var(--papel);border:1px solid var(--linea);border-radius:12px;padding:1.4rem}
+.rejilla{display:grid;grid-template-columns:1fr;gap:1rem}
+@media(min-width:720px){.rejilla.dos{grid-template-columns:1fr 1fr}.rejilla.tres{grid-template-columns:1fr 1fr 1fr}}
+fieldset{border:1px solid var(--linea);border-radius:10px;padding:1rem 1rem .4rem;margin:0 0 1.2rem}
+legend{font-weight:700;padding:0 .4rem;color:#111827}
+label{display:block;font-weight:600;margin:0 0 .3rem;font-size:.97rem}
+.campo{margin:0 0 1rem}
+.ayuda{display:block;font-weight:400;color:var(--suave);font-size:.9rem;margin-top:.1rem}
+input[type=text],input[type=email],input[type=number],select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--tinta);background:#fff;border:1px solid #6b7280;border-radius:8px;padding:.55rem .7rem;min-height:44px}
+textarea{min-height:5.5rem;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:#1e3a8a}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1e3a8a;outline-offset:2px}
+.check{display:flex;gap:.55rem;align-items:flex-start;font-weight:400;margin:.35rem 0}
+.check input{width:1.2rem;height:1.2rem;margin-top:.2rem;flex:none;accent-color:var(--azul)}
+.acciones{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.estado{min-height:1.5rem;font-weight:600;margin:.3rem 0}
+.estado.ok{color:var(--ok)}.estado.err{color:var(--error)}
+/* documento tipo cuaderno */
+.hoja{position:relative;background:#fff;border:1px solid var(--linea);border-radius:10px;padding:1.6rem 1.4rem 1.6rem 2.6rem;background-image:linear-gradient(90deg,transparent 1.7rem,var(--margen) 1.7rem,var(--margen) calc(1.7rem + 1px),transparent calc(1.7rem + 1px))}
+.hoja h2{font-size:1.5rem;margin-top:0}
+.hoja h3{font-size:1.1rem;color:var(--azul-osc);border-bottom:1px solid var(--renglon);padding-bottom:.2rem}
+.hoja h4{font-size:1rem;margin:1rem 0 .3rem}
+.hoja ul,.hoja ol{padding-left:1.3rem;margin:.3rem 0 .8rem}
+.hoja p{margin:.3rem 0 .7rem}
+.hoja table{border-collapse:collapse;width:100%;margin:.4rem 0 1rem;font-size:.97rem;background:#fff}
+.hoja th,.hoja td{border:1px solid var(--linea);padding:.4rem .55rem;text-align:left;vertical-align:top}
+.hoja th{background:#f3f5fa;width:34%}
+.ori{color:#5a4a00;background:#fff8db;border:1px dashed #d6b84a;border-radius:6px;padding:.35rem .6rem;font-size:.95rem}
+.etiqueta{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--azul-osc);background:var(--azul-claro);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem}
+.cita{border-left:3px solid var(--linea);padding:.2rem 0 .2rem .9rem;color:#374151;margin:.6rem 0 1rem}
+.clase{border:1px solid var(--renglon);border-radius:8px;padding:.6rem .9rem;margin:.6rem 0;background:#fff}
+.clase h4{margin-top:.2rem}
+details{background:#fff;border:1px solid var(--linea);border-radius:10px;padding:.8rem 1rem;margin:.6rem 0}
+summary{cursor:pointer;font-weight:700}
+.lista-form{max-width:640px}
+.nota-priv{font-size:.92rem;color:var(--suave);margin:.6rem 0 0}
+.lista-form .panel p{margin:.4rem 0}
+.oculto{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+footer{border-top:1px solid var(--linea);background:#fff;padding:1.4rem 0;font-size:.95rem;color:var(--suave)}
+footer a{color:var(--suave)}
+.indice{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin:1rem 0 0;padding:0;list-style:none;font-size:.97rem}
+@media(max-width:480px){.hoja{padding:1.2rem .9rem 1.2rem 2.2rem;background-image:linear-gradient(90deg,transparent 1.3rem,var(--margen) 1.3rem,var(--margen) calc(1.3rem + 1px),transparent calc(1.3rem + 1px))}.panel{padding:1rem}}
+@media print{
+  @page{margin:16mm}
+  body{background:#fff;color:#000;font-size:11pt}
+  header.top,footer,.no-imprimir,.salto,#lista,#preguntas{display:none!important}
+  body.imprimiendo main > *:not(#herramienta){display:none!important}
+  body.imprimiendo #herramienta > .cont > *:not(#resultado){display:none!important}
+  body.imprimiendo #resultado .acciones,body.imprimiendo #resultado .estado{display:none!important}
+  section.bloque{border:0;padding:0}
+  .hoja{border:0;padding:0;background:none}
+  .ori{background:none;border:1px dashed #999;color:#333}
+  .clase,.hoja table{break-inside:avoid}
+  h2,h3,h4{break-after:avoid}
+  a{color:#000;text-decoration:none}
+}
+</style>
+<script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="cont">
+    <a class="marca" href="/">Docente Listo <span>· Planificador docente</span></a>
+    <a class="btn peq sec" href="#lista">Lista de espera</a>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="cont hero">
+  <span class="etiqueta">Para docentes de Argentina</span>
+  <h1>Secuencia didáctica: armala gratis con esta plantilla y mirá un ejemplo completo</h1>
+  <p class="lead">Completá los datos de tu grupo y el generador te devuelve la secuencia con todos los apartados habituales (fundamentación, propósitos, objetivos, contenidos con referencia a los NAP, clases con inicio, desarrollo y cierre, recursos, evaluación y bibliografía), lista para copiar o guardar en PDF. Lo que dejes vacío aparece con una orientación para completarlo.</p>
+  <p class="aviso"><strong>Herramienta independiente, no oficial.</strong> Revisá siempre el resultado con la normativa de tu institución y de tu jurisdicción.</p>
+  <ul class="indice no-imprimir" aria-label="En esta página">
+    <li><a href="#herramienta">Generador</a></li>
+    <li><a href="#ejemplo">Ejemplo completo</a></li>
+    <li><a href="#que-es">Qué es y qué lleva</a></li>
+    <li><a href="#lista">Lista de espera</a></li>
+    <li><a href="#preguntas">Preguntas frecuentes</a></li>
+  </ul>
+</div>
+
+<section class="bloque" id="herramienta" aria-labelledby="t-herramienta">
+<div class="cont">
+  <h2 id="t-herramienta">Generador de secuencia didáctica (gratis, sin registro)</h2>
+  <p>Funciona en tu navegador: lo que escribís no se envía a ningún servidor. En los campos de lista, poné <strong>un elemento por renglón</strong>.</p>
+  <form id="form-sd" class="panel no-imprimir" novalidate>
+    <fieldset>
+      <legend>1. Datos de la secuencia</legend>
+      <div class="rejilla dos">
+        <div class="campo"><label for="f-titulo">Título de la secuencia</label><input type="text" id="f-titulo" name="titulo" placeholder="Ej.: Luces y sombras"></div>
+        <div class="campo"><label for="f-inst">Institución</label><input type="text" id="f-inst" name="inst" placeholder="Ej.: Escuela N.º 12"></div>
+        <div class="campo"><label for="f-nivel">Nivel</label>
+          <select id="f-nivel" name="nivel">
+            <option value="inicial">Nivel inicial</option>
+            <option value="primaria1" selected>Primaria – primer ciclo</option>
+            <option value="primaria2">Primaria – segundo ciclo</option>
+            <option value="secundaria">Secundaria</option>
+          </select></div>
+        <div class="campo"><label for="f-grado">Grado, año o sala</label><input type="text" id="f-grado" name="grado" placeholder="Ej.: 2.º grado «B» / Sala de 5"></div>
+        <div class="campo"><label for="f-area">Área o campo de experiencia</label><input type="text" id="f-area" name="area" placeholder="Ej.: Ciencias Naturales"></div>
+        <div class="campo"><label for="f-docente">Docente</label><input type="text" id="f-docente" name="docente" placeholder="Nombre y apellido"></div>
+        <div class="campo"><label for="f-juris">Jurisdicción</label>
+          <select id="f-juris" name="juris">
+            <option value="">— Elegí tu jurisdicción —</option>
+            <option>Buenos Aires</option><option>Catamarca</option><option>Chaco</option><option>Chubut</option><option>Ciudad Autónoma de Buenos Aires</option><option>Córdoba</option><option>Corrientes</option><option>Entre Ríos</option><option>Formosa</option><option>Jujuy</option><option>La Pampa</option><option>La Rioja</option><option>Mendoza</option><option>Misiones</option><option>Neuquén</option><option>Río Negro</option><option>Salta</option><option>San Juan</option><option>San Luis</option><option>Santa Cruz</option><option>Santa Fe</option><option>Santiago del Estero</option><option>Tierra del Fuego, Antártida e Islas del Atlántico Sur</option><option>Tucumán</option>
+          </select></div>
+        <div class="campo"><label for="f-diseno">Diseño curricular de tu jurisdicción<span class="ayuda">Nombre y año del documento que usás (lo completás vos).</span></label><input type="text" id="f-diseno" name="diseno" placeholder="Ej.: Diseño curricular de nivel primario, año…"></div>
+        <div class="campo"><label for="f-clases">Cantidad de clases</label><input type="number" id="f-clases" name="clases" min="1" max="15" value="4" inputmode="numeric"></div>
+        <div class="campo"><label for="f-periodo">Período o fechas</label><input type="text" id="f-periodo" name="periodo" placeholder="Ej.: 2 semanas de septiembre"></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>2. Sentido de la propuesta</legend>
+      <div class="campo"><label for="f-fund">Fundamentación<span class="ayuda">Por qué esta secuencia, para este grupo y en este momento.</span></label><textarea id="f-fund" name="fund"></textarea></div>
+      <div class="rejilla dos">
+        <div class="campo"><label for="f-prop">Propósitos (lo que se propone el docente)</label><textarea id="f-prop" name="prop" placeholder="Ofrecer situaciones de…"></textarea></div>
+        <div class="campo"><label for="f-obj">Objetivos (lo que se espera que logren los alumnos)</label><textarea id="f-obj" name="obj" placeholder="Distinguir…&#10;Explicar con sus palabras…"></textarea></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>3. Contenidos</legend>
+      <div class="rejilla dos">
+        <div class="campo"><label for="f-cont">Contenidos (según tu diseño curricular)</label><textarea id="f-cont" name="cont"></textarea></div>
+        <div class="campo"><label for="f-nap">NAP de referencia<span class="ayuda">Copialos textuales del documento oficial del año o ciclo.</span></label><textarea id="f-nap" name="nap"></textarea></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>4. Clases, recursos y evaluación</legend>
+      <div class="campo"><label for="f-ideas">Idea central de cada clase<span class="ayuda">Un renglón por clase, en orden. Si faltan, se completan con orientaciones.</span></label><textarea id="f-ideas" name="ideas" placeholder="Clase 1: ¿Qué sabemos de…?&#10;Clase 2: …"></textarea></div>
+      <div class="rejilla dos">
+        <div class="campo"><label for="f-rec">Recursos</label><textarea id="f-rec" name="rec"></textarea></div>
+        <div class="campo"><label for="f-crit">Criterios de evaluación</label><textarea id="f-crit" name="crit"></textarea></div>
+      </div>
+      <div class="campo" role="group" aria-labelledby="t-instr">
+        <p id="t-instr" style="font-weight:600;margin:0 0 .3rem">Instrumentos de evaluación</p>
+        <div class="rejilla dos">
+          <label class="check"><input type="checkbox" name="instr" value="Registro de observación de clase"> Registro de observación de clase</label>
+          <label class="check"><input type="checkbox" name="instr" value="Producciones escritas o gráficas de los alumnos"> Producciones escritas o gráficas</label>
+          <label class="check"><input type="checkbox" name="instr" value="Lista de cotejo"> Lista de cotejo</label>
+          <label class="check"><input type="checkbox" name="instr" value="Rúbrica"> Rúbrica</label>
+          <label class="check"><input type="checkbox" name="instr" value="Puesta en común y registro de intervenciones orales"> Puesta en común oral</label>
+          <label class="check"><input type="checkbox" name="instr" value="Autoevaluación de los alumnos"> Autoevaluación</label>
+        </div>
+      </div>
+      <div class="campo"><label for="f-bib">Bibliografía</label><textarea id="f-bib" name="bib"></textarea></div>
+    </fieldset>
+    <div class="acciones">
+      <button type="submit" class="btn">Generar secuencia</button>
+      <button type="button" class="btn sec" id="b-ejemplo">Probar con los datos del ejemplo</button>
+      <button type="reset" class="btn sec">Vaciar</button>
+    </div>
+  </form>
+
+  <div id="resultado" hidden>
+    <div class="acciones no-imprimir">
+      <button type="button" class="btn" id="b-copiar">Copiar</button>
+      <button type="button" class="btn sec" id="b-imprimir">Imprimir / guardar PDF</button>
+      <a class="btn sec" href="#form-sd">Volver a editar</a>
+    </div>
+    <p class="estado no-imprimir" id="estado-copia" role="status" aria-live="polite"></p>
+    <article class="hoja" id="doc" tabindex="-1" aria-label="Secuencia didáctica generada"></article>
+  </div>
+</div>
+</section>
+
+<section class="bloque" id="ejemplo" aria-labelledby="t-ejemplo">
+<div class="cont">
+  <h2 id="t-ejemplo">Ejemplo completo: secuencia didáctica de 2.º grado, Ciencias Naturales</h2>
+  <p><strong>Ejemplo orientativo.</strong> Es una propuesta escrita para mostrar cómo se ve una secuencia terminada. Los NAP están citados textualmente del documento oficial del primer ciclo; los contenidos los tenés que ajustar a la redacción del diseño curricular de tu jurisdicción, que acá no reproducimos.</p>
+  <article class="hoja" aria-label="Ejemplo de secuencia didáctica">
+    <h2>Secuencia didáctica: «Luces y sombras»</h2>
+    <table>
+      <tr><th scope="row">Institución</th><td>Escuela primaria (ejemplo)</td></tr>
+      <tr><th scope="row">Nivel y grado</th><td>Primaria, primer ciclo – 2.º grado</td></tr>
+      <tr><th scope="row">Área</th><td>Ciencias Naturales</td></tr>
+      <tr><th scope="row">Docente</th><td>(nombre de la o el docente)</td></tr>
+      <tr><th scope="row">Duración</th><td>6 clases de 80 minutos (aprox. 3 semanas)</td></tr>
+      <tr><th scope="row">Marco curricular</th><td>NAP de Ciencias Naturales, 1.<sup>er</sup> ciclo, segundo año, y diseño curricular de la jurisdicción (completar)</td></tr>
+    </table>
+
+    <h3>Fundamentación</h3>
+    <p>A esta edad los chicos y las chicas juegan con su sombra en el patio, notan que «se estira» a la tarde y prenden la linterna debajo de la frazada. Esa experiencia cotidiana es una puerta de entrada muy buena a la alfabetización científica: permite hacerse preguntas, anticipar qué va a pasar, probar, registrar y comparar resultados con los de otros. La secuencia parte de esas preguntas y las ordena en exploraciones sencillas con linternas y materiales de uso diario, para que el grupo pase de «la sombra me sigue» a explicar que se forma cuando un objeto no deja pasar la luz, y que su tamaño y su posición cambian si se mueve el objeto o la fuente de luz. El cierre con un teatro de sombras les da un motivo real para usar lo aprendido y comunicarlo a otro grupo.</p>
+
+    <h3>Propósitos (del docente)</h3>
+    <ul>
+      <li>Ofrecer situaciones de exploración sistemática con fuentes de luz y materiales diversos, con consignas que inviten a anticipar antes de probar.</li>
+      <li>Promover el registro de lo observado en distintos formatos (dibujos, tablas sencillas, oraciones dictadas al docente o escritas por los alumnos).</li>
+      <li>Favorecer la confrontación de resultados entre grupos y la elaboración de explicaciones compartidas, incorporando vocabulario específico.</li>
+      <li>Generar condiciones de trabajo seguro con linternas y materiales, y de cuidado de los ojos (no mirar directamente fuentes de luz intensa).</li>
+    </ul>
+
+    <h3>Objetivos (de los alumnos)</h3>
+    <p>Que los alumnos puedan:</p>
+    <ul>
+      <li>Distinguir fuentes de luz de objetos que solo se ven porque están iluminados.</li>
+      <li>Clasificar materiales en transparentes, translúcidos y opacos según cuánta luz dejan pasar, y relacionar esa propiedad con algunos usos (ventanas, cortinas, anteojos de sol, lámparas).</li>
+      <li>Explicar con sus palabras que la sombra se forma cuando un objeto opaco no deja pasar la luz.</li>
+      <li>Anticipar y comprobar cómo cambia una sombra cuando se acerca o aleja el objeto de la linterna, o cuando se mueve la linterna.</li>
+      <li>Registrar observaciones y comunicarlas al grupo.</li>
+    </ul>
+
+    <h3>Contenidos</h3>
+    <ul>
+      <li>Fuentes de luz naturales y artificiales. Objetos iluminados.</li>
+      <li>Comportamiento de los materiales frente a la luz: transparentes, translúcidos y opacos. Relación con sus usos.</li>
+      <li>Formación de sombras. Cambios en el tamaño y la posición de la sombra según el movimiento del objeto, de la fuente de luz o de ambos.</li>
+      <li>Procedimientos: anticipación, exploración, registro, comparación de resultados y comunicación.</li>
+    </ul>
+    <p class="ori">En tu documento, reemplazá esta redacción por la del diseño curricular de tu jurisdicción para 2.º grado.</p>
+
+    <h4>NAP de referencia (Ciencias Naturales, 1.<sup>er</sup> ciclo, segundo año)</h4>
+    <div class="cita">
+      <p>«La comprensión de las características ópticas de algunos materiales y de su comportamiento frente a la luz, estableciendo relaciones con sus usos.» <em>(En relación con los materiales y sus cambios)</em></p>
+      <p>«La identificación de fuentes lumínicas y de materiales de acuerdo a su comportamiento frente a la luz y del comportamiento de los cuerpos iluminados en relación a su movimiento, al movimiento de la fuente luminosa, o al de ambos.» <em>(En relación con los fenómenos del mundo físico)</em></p>
+    </div>
+
+    <h3>Secuencia de clases</h3>
+    <div class="clase">
+      <h4>Clase 1. ¿De dónde viene la luz?</h4>
+      <p><strong>Inicio:</strong> con la persiana baja, la docente pregunta: «¿Podemos ver si apagamos todas las luces? ¿Por qué?». Se anotan en un afiche las ideas del grupo, sin corregirlas: van a volver a mirarlas al final.</p>
+      <p><strong>Desarrollo:</strong> en grupos de cuatro reciben tarjetas con imágenes (sol, vela, linterna, luna, espejo, lámpara, pantalla de celular, cuchara de metal) y las separan en «da luz» / «no da luz». Puesta en común de los casos dudosos (luna, espejo): la docente aporta información para distinguir fuente de luz de objeto iluminado.</p>
+      <p><strong>Cierre:</strong> cada alumno dibuja en el cuaderno una fuente de luz natural y una artificial, con su nombre. Se arma un cartel con las palabras nuevas: <em>fuente de luz, natural, artificial</em>.</p>
+    </div>
+    <div class="clase">
+      <h4>Clase 2. ¿Qué deja pasar la luz?</h4>
+      <p><strong>Inicio:</strong> se muestran los materiales que van a usar (vidrio de un portarretratos sin bordes filosos, papel manteca, cartón, tela fina, papel de aluminio, celofán, bolsa de nailon, madera). Cada grupo anticipa, marcando en una tabla, cuáles van a dejar pasar la luz.</p>
+      <p><strong>Desarrollo:</strong> con la linterna apoyada sobre la mesa, ponen cada material delante y miran la pared: ¿se ve la luz entera, un poco, nada? Completan la segunda columna de la tabla («lo que pasó») al lado de la anticipación.</p>
+      <p><strong>Cierre:</strong> comparación entre grupos. Si un grupo obtuvo otro resultado con el mismo material, se repite la prueba delante de todos. La docente introduce los términos <em>transparente, translúcido y opaco</em> para nombrar los tres grupos que armaron.</p>
+    </div>
+    <div class="clase">
+      <h4>Clase 3. Materiales y usos</h4>
+      <p><strong>Inicio:</strong> recorrida por la escuela buscando objetos transparentes, translúcidos y opacos (ventanas, vidrio esmerilado del baño, cortinas, puertas).</p>
+      <p><strong>Desarrollo:</strong> en grupos, eligen dos objetos de la recorrida y responden: «¿Por qué estará hecho de ese material? ¿Qué pasaría si fuera de otro?». Ejemplo para modelizar en el pizarrón: una ventana de cartón no dejaría entrar la luz.</p>
+      <p><strong>Cierre:</strong> cada grupo comparte una respuesta. Registro colectivo en un cuadro de tres columnas que queda en el aula.</p>
+    </div>
+    <div class="clase">
+      <h4>Clase 4. ¿Cómo se forma una sombra?</h4>
+      <p><strong>Inicio:</strong> en el patio, en un día de sol, juegan a «pisar la sombra» del compañero. Pregunta para volver al aula: «¿Por qué tenemos sombra? ¿Por qué no se la podemos pisar al otro si nos ponemos debajo del techo?».</p>
+      <p><strong>Desarrollo:</strong> con linternas y muñecos de cartón, prueban qué hace falta para que aparezca una sombra en la pared. Se retoma la clase 2: ¿qué pasa con la sombra de un objeto transparente? ¿Y con uno translúcido?</p>
+      <p><strong>Cierre:</strong> escritura colectiva de una explicación, dictada a la docente: «La sombra se forma cuando…». Se compara con las ideas del afiche de la clase 1.</p>
+    </div>
+    <div class="clase">
+      <h4>Clase 5. Sombras que cambian</h4>
+      <p><strong>Inicio:</strong> pregunta problema: «¿Cómo hago para que la sombra del muñeco sea más grande sin cambiar el muñeco?». Cada grupo anota su anticipación.</p>
+      <p><strong>Desarrollo:</strong> prueban acercar y alejar el muñeco de la linterna, y mover la linterna hacia arriba y hacia los costados, dejando el muñeco quieto. Registran con dibujos en una hoja dividida en cuatro («cerca», «lejos», «linterna arriba», «linterna al costado»).</p>
+      <p><strong>Cierre:</strong> puesta en común: ¿se cumplió lo que anticiparon? Se agrega al cartel de la explicación: qué pasa con la sombra cuando se mueve el objeto y cuando se mueve la fuente de luz.</p>
+    </div>
+    <div class="clase">
+      <h4>Clase 6. Teatro de sombras</h4>
+      <p><strong>Inicio:</strong> cada grupo recibe una historia breve y decide qué personajes recortar en cartulina (opacos) y qué parte del escenario hacer con papel de color translúcido.</p>
+      <p><strong>Desarrollo:</strong> preparan y ensayan la escena detrás de una sábana con una linterna. Usan a propósito lo aprendido: acercar un personaje a la linterna (alejarlo de la sábana) para que su sombra «crezca», mover la luz para que «se haga de noche».</p>
+      <p><strong>Cierre:</strong> presentan la obra a otro grado y, antes de empezar, cada grupo explica en una oración cómo logró un efecto. Autoevaluación con caritas sobre tres preguntas (¿anticipé antes de probar?, ¿registré lo que vi?, ¿expliqué cómo se forma la sombra?).</p>
+    </div>
+
+    <h3>Recursos</h3>
+    <ul>
+      <li>Linternas (una por grupo) y una lámpara de escritorio; pilas de repuesto.</li>
+      <li>Materiales para probar: vidrio sin bordes filosos, papel manteca, cartón, tela fina, papel de aluminio, celofán, bolsa de nailon, madera.</li>
+      <li>Tarjetas con imágenes, afiches, cuadernos, cartulinas, palitos de brochette sin punta, sábana blanca.</li>
+      <li>Tabla de registro anticipación / resultado (fotocopia por grupo).</li>
+    </ul>
+
+    <h3>Evaluación</h3>
+    <h4>Criterios</h4>
+    <ul>
+      <li>Distingue fuentes de luz de objetos iluminados en ejemplos cotidianos.</li>
+      <li>Clasifica materiales según dejen pasar la luz y justifica algún uso.</li>
+      <li>Explica con sus palabras cómo se forma una sombra.</li>
+      <li>Anticipa y luego compara su anticipación con lo que observó.</li>
+      <li>Registra lo observado y participa en las puestas en común.</li>
+    </ul>
+    <h4>Instrumentos</h4>
+    <ul>
+      <li>Registro de observación de clase (docente), con los criterios como columnas.</li>
+      <li>Tablas de anticipación y resultados de las clases 2 y 5.</li>
+      <li>Explicación colectiva de la clase 4 y oraciones individuales de la clase 6.</li>
+      <li>Autoevaluación de la clase 6.</li>
+    </ul>
+
+    <h3>Bibliografía</h3>
+    <ul>
+      <li>Ministerio de Educación de la Nación (s. f.). <em>Núcleos de Aprendizajes Prioritarios. 1.<sup>er</sup> ciclo, Educación Primaria. 1.º, 2.º y 3.<sup>er</sup> años</em>. Ciencias Naturales, pp. 34-37. Edición sin fecha ni lugar impresos; acuerdos aprobados por el Consejo Federal de Educación entre 2004 y 2012 (Res. CFCyE 214/04 a Res. CFE 182/12). Disponible en <a href="https://www.educ.ar/recursos/132575/nap-educacion-primaria-primer-ciclo">educ.ar</a>.</li>
+      <li>Diseño curricular de la jurisdicción para el nivel primario (completar con el documento vigente en tu provincia).</li>
+      <li>Ley de Educación Nacional N.º 26.206 (2006), artículo 85.</li>
+    </ul>
+  </article>
+</div>
+</section>
+
+<section class="bloque" id="que-es" aria-labelledby="t-que-es">
+<div class="cont">
+  <h2 id="t-que-es">Qué es una secuencia didáctica y qué apartados lleva</h2>
+  <p>Una secuencia didáctica es un conjunto de clases encadenadas alrededor de un mismo contenido o problema, en el que cada clase retoma lo anterior y prepara la siguiente. No es una lista de actividades sueltas: tiene un propósito, un recorrido y una evaluación que mira ese recorrido.</p>
+  <h3>Los apartados habituales</h3>
+  <p>No hay un formato único nacional: cada institución, supervisión o jurisdicción puede pedir el suyo. Los apartados que más se repiten, y los que arma el generador, son:</p>
+  <ul>
+    <li><strong>Datos:</strong> institución, nivel, grado o sala, área, docente y duración.</li>
+    <li><strong>Fundamentación:</strong> por qué enseñar esto, a este grupo, en este momento.</li>
+    <li><strong>Propósitos:</strong> lo que el docente se propone ofrecer o promover.</li>
+    <li><strong>Objetivos:</strong> lo que se espera que los alumnos logren.</li>
+    <li><strong>Contenidos:</strong> tomados del diseño curricular jurisdiccional, con referencia a los NAP.</li>
+    <li><strong>Secuencia de clases:</strong> cada clase con inicio, desarrollo y cierre.</li>
+    <li><strong>Recursos, evaluación</strong> (criterios e instrumentos) <strong>y bibliografía</strong>.</li>
+  </ul>
+  <h3>NAP y diseño curricular: quién define qué</h3>
+  <p>En Argentina el currículo tiene dos niveles. La <a href="https://www.argentina.gob.ar/normativa/nacional/ley-26206-123542/texto" rel="noopener">Ley de Educación Nacional 26.206</a> establece en su artículo 85 que el Ministerio de Educación, en acuerdo con el Consejo Federal de Educación, «definirá estructuras y contenidos curriculares comunes y núcleos de aprendizaje prioritarios en todos los niveles y años de la escolaridad obligatoria». Esos son los <strong>NAP</strong>, el marco federal común.</p>
+  <p>Cada provincia y la Ciudad de Buenos Aires tienen además su propio <strong>diseño curricular</strong>, que es el que tenés que usar para redactar los contenidos. El propio documento de los NAP aclara que la secuenciación anual «no debe interpretarse como un diseño que sustituye o niega las definiciones jurisdiccionales». Por eso el generador te pide los dos: los NAP de referencia y el nombre del diseño de tu jurisdicción. No inventamos contenidos provinciales: consultá el documento vigente en tu jurisdicción.</p>
+  <p>Fuentes de los NAP: la colección oficial está publicada en el portal <a href="https://www.educ.ar/recursos/150199/coleccion-ncleos-de-aprendizajes-prioritarios-nap" rel="noopener">educ.ar (Colección Núcleos de Aprendizajes Prioritarios)</a>, con documentos por nivel, por ejemplo <a href="https://www.educ.ar/recursos/132575/nap-educacion-primaria-primer-ciclo" rel="noopener">NAP Educación Primaria, Primer Ciclo</a>. El documento indica que los NAP fueron aprobados por el Consejo Federal de Educación en etapas sucesivas entre 2004 y 2012.</p>
+  <h3>Secuencia didáctica en nivel inicial</h3>
+  <p>En el nivel inicial la estructura es la misma, pero conviene hablar de sala y de niños y niñas, pensar momentos más breves y apoyarse en el juego, la exploración y la oralidad. Existe un documento de NAP específico para el nivel inicial dentro de la misma colección oficial.</p>
+  <h3>Secuencia didáctica en primaria</h3>
+  <p>En primaria, los NAP están organizados por ciclo y por año, y por área. Es útil que la secuencia indique con claridad a qué año corresponden los NAP que citás y que el registro de los alumnos (tablas, dibujos, escrituras) quede como evidencia para la evaluación.</p>
+  <h3>Secuencia didáctica y planificación anual</h3>
+  <p>La <strong>planificación anual</strong> organiza todo el año de un área o grado: contenidos, orden y tiempos. La secuencia didáctica desarrolla en detalle un tramo de esa planificación. Si ya tenés tu planificación anual, cada bloque puede convertirse en una o varias secuencias con este generador.</p>
+</div>
+</section>
+
+<section class="bloque" id="lista" aria-labelledby="t-lista">
+<div class="cont lista-form">
+  <h2 id="t-lista">Lista de espera</h2>
+  <p>Estamos preparando un generador con IA que arma el borrador de tu secuencia didáctica completa (fundamentación, objetivos, clases y evaluación) en minutos. Si querés probarlo gratis cuando esté listo, mandanos un correo y te avisamos.</p>
+  <div class="panel">
+    <p><a class="btn" id="l-mailto" href="mailto:situacionfacil.es@gmail.com?subject=Lista%20de%20espera%20%E2%80%94%20Docente%20Listo%20%C2%B7%20Secuencia%20did%C3%A1ctica%20(Argentina)&amp;body=Hola%2C%20quiero%20que%20me%20avisen%20cuando%20est%C3%A9%20listo%20el%20generador%20con%20IA%20de%20secuencias%20did%C3%A1cticas%20para%20Argentina.%0A%0A(Pod%C3%A9s%20agregar%20tu%20nivel%2C%20grado%20o%20lo%20que%20m%C3%A1s%20te%20ayudar%C3%ADa.)">Avisarme cuando esté listo</a></p>
+    <p>¿No se abre tu correo? Escribinos a <strong>situacionfacil.es@gmail.com</strong> con el asunto «Lista de espera Argentina».</p>
+    <p><button type="button" class="btn sec peq" id="l-copiar">Copiar dirección</button></p>
+    <p class="estado ok" id="l-estado" role="status" aria-live="polite"></p>
+    <p class="nota-priv">Vamos a usar tu correo solo para avisarte del lanzamiento de esta herramienta. Podés pedir la baja cuando quieras respondiendo «baja». Más información en la <a href="https://operadoradigital.es/privacidad.html#lista-de-espera">política de privacidad</a>.</p>
+  </div>
+</div>
+</section>
+
+<section class="bloque" id="preguntas" aria-labelledby="t-preguntas">
+<div class="cont">
+  <h2 id="t-preguntas">Preguntas frecuentes</h2>
+  <details><summary>¿Es gratis?</summary><p>Sí. El generador de esta página y el ejemplo son gratis y funcionan en tu navegador, sin registro. El generador con IA que estamos preparando todavía no existe: cuando esté listo lo vamos a anunciar a quienes se anoten en la lista de espera, con sus condiciones.</p></details>
+  <details><summary>¿La IA va a reemplazar al docente?</summary><p>No. La idea es que genere un borrador que vos revisás, corregís y adaptás a tu grupo, a tu institución y al diseño curricular de tu jurisdicción. La decisión pedagógica es tuya.</p></details>
+  <details><summary>¿Es una herramienta oficial?</summary><p>No. Docente Listo es una herramienta independiente, un proyecto de Operadora Digital. No estamos vinculados al Ministerio de Educación de la Nación, al Consejo Federal de Educación ni a ningún ministerio provincial. Citamos las fuentes oficiales con enlace para que las consultes.</p></details>
+  <details><summary>¿Sirve para nivel inicial y para primaria?</summary><p>Sí. Podés elegir nivel inicial, primaria o secundaria; el documento cambia algunas orientaciones (por ejemplo, sala o grado). Los apartados son los habituales, pero cada institución y cada jurisdicción puede pedir otro formato: revisalo antes de entregar.</p></details>
+  <details><summary>¿Guardan lo que escribo en el formulario?</summary><p>No. El generador funciona entero en tu navegador y no envía lo que escribís a ningún servidor. Solo tenemos tu correo si nos mandás un correo para la lista de espera, y lo usamos únicamente para avisarte del lanzamiento. Más detalles en <a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a>.</p></details>
+  <details><summary>¿Qué diferencia hay entre secuencia didáctica y planificación anual?</summary><p>La planificación anual organiza todo el año de un área o grado: qué contenidos se enseñan y en qué orden. La secuencia didáctica desarrolla un tramo concreto de esa planificación en varias clases encadenadas, con sus actividades y su evaluación.</p></details>
+  <p class="aviso" style="margin-top:1.2rem"><strong>Herramienta independiente, no oficial.</strong> Revisá siempre el resultado con la normativa de tu institución y de tu jurisdicción.</p>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="cont">© Docente Listo · un proyecto de <a href="https://operadoradigital.es/">Operadora Digital</a> · <a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a> · <a href="https://operadoradigital.es/privacidad.html">Privacidad</a></div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(id){ return document.getElementById(id); };
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function lineas(s){ return String(s||'').split(/\r?\n/).map(function(x){ return x.replace(/^\s*[-•*·]\s*/,'').trim(); }).filter(Boolean); }
+  function ori(t){ return '<p class="ori">Orientación: ' + t + '</p>'; }
+  function lista(arr, vacio){ return arr.length ? '<ul>' + arr.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : ori(vacio); }
+  function val(id){ return ($(id).value || '').trim(); }
+
+  var nivelTxt = {inicial:'Nivel inicial', primaria1:'Primaria – primer ciclo', primaria2:'Primaria – segundo ciclo', secundaria:'Secundaria'};
+
+  function generar(){
+    var n = parseInt($('f-clases').value, 10);
+    if (isNaN(n) || n < 1) n = 1; if (n > 15) n = 15;
+    var nivel = $('f-nivel').value;
+    var esInicial = nivel === 'inicial';
+    var alumnos = esInicial ? 'los niños y las niñas' : 'los alumnos';
+    var titulo = val('f-titulo');
+    var juris = val('f-juris');
+    var diseno = val('f-diseno');
+    var h = '';
+    h += '<h2>Secuencia didáctica' + (titulo ? ': «' + esc(titulo) + '»' : '') + '</h2>';
+    if (!titulo) h += ori('poné un título breve que nombre el contenido o la pregunta que recorre la secuencia.');
+    var filas = [
+      ['Institución', val('f-inst')],
+      ['Nivel', nivelTxt[nivel]],
+      [esInicial ? 'Sala' : 'Grado / año', val('f-grado')],
+      [esInicial ? 'Campo de experiencia / área' : 'Área', val('f-area')],
+      ['Docente', val('f-docente')],
+      ['Jurisdicción', juris],
+      ['Duración', n + (n === 1 ? ' clase' : ' clases') + (val('f-periodo') ? ' (' + val('f-periodo') + ')' : '')],
+      ['Marco curricular', 'NAP (marco federal) y ' + (diseno ? diseno : 'diseño curricular de la jurisdicción') ]
+    ];
+    h += '<table>' + filas.map(function(f){ return '<tr><th scope="row">' + esc(f[0]) + '</th><td>' + (f[1] ? esc(f[1]) : '<span class="ori">completar</span>') + '</td></tr>'; }).join('') + '</table>';
+
+    h += '<h3>Fundamentación</h3>';
+    var fund = val('f-fund');
+    h += fund ? fund.split(/\n{2,}|\r?\n/).filter(Boolean).map(function(p){ return '<p>' + esc(p.trim()) + '</p>'; }).join('') : ori('explicá en un párrafo o dos por qué es valioso enseñar esto, qué saben ya ' + alumnos + ' y qué situación del grupo o del entorno le da sentido. Mencioná el enfoque del área según tu diseño curricular.');
+
+    h += '<h3>Propósitos (del docente)</h3>';
+    h += lista(lineas(val('f-prop')), 'redactá desde el rol docente, con verbos como «ofrecer», «promover», «generar condiciones para», «favorecer».');
+    h += '<h3>Objetivos (de ' + (esInicial ? 'los niños y las niñas' : 'los alumnos') + ')</h3>';
+    var obj = lineas(val('f-obj')).filter(function(x){ return !/^que\s.*pued(a|an)\s*[:.…]*$/i.test(x); }).map(function(x){ return x.replace(/^que\s+(los|las)?\s*(alumnos|alumnas|niños|niñas|chicos|chicas|estudiantes)(\s+y\s+(los|las)\s+\S+)?\s+puedan\s*:?\s*/i,''); }).map(function(x){ return x.charAt(0).toUpperCase() + x.slice(1); });
+    h += obj.length ? '<p>Que ' + alumnos + ' puedan:</p>' + lista(obj, '') : ori('empezá con «Que ' + alumnos + ' puedan…» y usá verbos observables: identificar, comparar, explicar, registrar, producir.');
+
+    h += '<h3>Contenidos</h3>';
+    h += lista(lineas(val('f-cont')), 'copiá los contenidos con la redacción del diseño curricular de ' + (juris ? esc(juris) : 'tu jurisdicción') + (diseno ? ' (' + esc(diseno) + ')' : '') + ' para el grado o la sala.');
+    h += '<h4>NAP de referencia</h4>';
+    var nap = lineas(val('f-nap'));
+    h += nap.length ? '<div class="cita">' + nap.map(function(x){ return '<p>«' + esc(x.replace(/^[«"]|[»"]$/g,'')) + '»</p>'; }).join('') + '</div>' : ori('citá textualmente los NAP del área y del año o ciclo que trabajás, tomados del documento oficial de la colección NAP.');
+
+    h += '<h3>Secuencia de clases</h3>';
+    var ideas = lineas(val('f-ideas'));
+    for (var i = 1; i <= n; i++) {
+      var idea = ideas[i-1] ? ideas[i-1].replace(/^clase\s*\d+\s*[:.\-–]\s*/i,'') : '';
+      h += '<div class="clase"><h4>Clase ' + i + (idea ? '. ' + esc(idea) : '') + '</h4>';
+      if (!idea) h += ori('escribí la idea o la pregunta central de esta clase.');
+      var ini, des, cie;
+      if (i === 1) {
+        ini = 'presentá la pregunta o el problema que recorre la secuencia y relevá las ideas previas de ' + alumnos + ' (registralas para retomarlas al final).';
+        des = 'primera exploración o actividad en grupos pequeños, con una consigna clara y un registro sencillo.';
+        cie = 'puesta en común: qué descubrimos, qué preguntas nos quedan para la próxima clase.';
+      } else if (i === n && n > 1) {
+        ini = 'retomá lo trabajado en las clases anteriores (afiches, registros, palabras nuevas).';
+        des = 'actividad de integración o producción final en la que ' + alumnos + ' usen lo aprendido en una situación nueva.';
+        cie = 'socialización de las producciones, comparación con las ideas iniciales y autoevaluación breve.';
+      } else {
+        ini = 'recuperá lo hecho en la clase ' + (i-1) + ' y planteá la consigna o pregunta del día.';
+        des = 'actividad principal: exploración, lectura, resolución o producción, con intervenciones docentes previstas.';
+        cie = 'puesta en común y registro de lo aprendido (cartel, cuaderno, cuadro).';
+      }
+      h += '<p><strong>Inicio:</strong> <span class="ori">' + ini + '</span></p>';
+      h += '<p><strong>Desarrollo:</strong> <span class="ori">' + des + '</span></p>';
+      h += '<p><strong>Cierre:</strong> <span class="ori">' + cie + '</span></p></div>';
+    }
+
+    h += '<h3>Recursos</h3>';
+    h += lista(lineas(val('f-rec')), 'materiales, textos, imágenes, espacios y dispositivos que vas a usar en cada clase.');
+    h += '<h3>Evaluación</h3><h4>Criterios</h4>';
+    h += lista(lineas(val('f-crit')), 'formulá qué vas a mirar en relación con cada objetivo (por ejemplo: «explica con sus palabras…», «registra…»).');
+    h += '<h4>Instrumentos</h4>';
+    var ins = Array.prototype.slice.call(document.querySelectorAll('input[name="instr"]:checked')).map(function(c){ return c.value; });
+    h += lista(ins, 'elegí cómo vas a recoger evidencias: registro de observación, producciones, lista de cotejo, rúbrica, autoevaluación.');
+    h += '<h3>Bibliografía</h3>';
+    var bib = lineas(val('f-bib'));
+    if (!bib.length) {
+      bib = ['Ministerio de Educación de la Nación (s. f.). Núcleos de Aprendizajes Prioritarios (documento del nivel y ciclo correspondiente). Acuerdos aprobados por el Consejo Federal de Educación entre 2004 y 2012.'];
+      bib.push(diseno ? diseno : 'Diseño curricular de la jurisdicción (completar)');
+    }
+    h += lista(bib, '');
+    h += '<p class="ori">Documento generado con Docente Listo · Planificador docente (herramienta independiente, no oficial). Revisalo con la normativa de tu institución y de tu jurisdicción.</p>';
+    return h;
+  }
+
+  $('form-sd').addEventListener('submit', function(e){
+    e.preventDefault();
+    $('doc').innerHTML = generar();
+    $('resultado').hidden = false;
+    $('estado-copia').textContent = '';
+    $('doc').focus({preventScroll:true});
+    $('resultado').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  $('b-ejemplo').addEventListener('click', function(){
+    var d = {
+      'f-titulo':'Luces y sombras', 'f-inst':'Escuela primaria (ejemplo)', 'f-grado':'2.º grado', 'f-area':'Ciencias Naturales', 'f-docente':'',
+      'f-diseno':'', 'f-clases':'6', 'f-periodo':'3 semanas',
+      'f-fund':'A esta edad juegan con su sombra en el patio y notan que cambia a lo largo del día. Partimos de esas preguntas para hacer exploraciones sencillas con linternas y materiales de uso diario, registrar lo que pasa y comparar resultados entre grupos.',
+      'f-prop':'Ofrecer situaciones de exploración sistemática con fuentes de luz y materiales diversos.\nPromover el registro de lo observado en distintos formatos.\nFavorecer la confrontación de resultados entre grupos y el uso de vocabulario específico.',
+      'f-obj':'Distinguir fuentes de luz de objetos iluminados.\nClasificar materiales en transparentes, translúcidos y opacos y relacionarlos con sus usos.\nExplicar con sus palabras cómo se forma una sombra.\nAnticipar y comprobar cómo cambia una sombra al mover el objeto o la linterna.',
+      'f-cont':'Fuentes de luz naturales y artificiales.\nComportamiento de los materiales frente a la luz: transparentes, translúcidos y opacos.\nFormación de sombras y sus cambios.',
+      'f-nap':'La comprensión de las características ópticas de algunos materiales y de su comportamiento frente a la luz, estableciendo relaciones con sus usos.\nLa identificación de fuentes lumínicas y de materiales de acuerdo a su comportamiento frente a la luz y del comportamiento de los cuerpos iluminados en relación a su movimiento, al movimiento de la fuente luminosa, o al de ambos.',
+      'f-ideas':'¿De dónde viene la luz?\n¿Qué deja pasar la luz?\nMateriales y usos\n¿Cómo se forma una sombra?\nSombras que cambian\nTeatro de sombras',
+      'f-rec':'Linternas (una por grupo)\nMateriales para probar: vidrio, papel manteca, cartón, tela, aluminio, celofán\nCartulinas, sábana blanca, afiches',
+      'f-crit':'Distingue fuentes de luz de objetos iluminados.\nClasifica materiales según dejen pasar la luz y justifica algún uso.\nExplica cómo se forma una sombra.\nCompara su anticipación con lo observado.',
+      'f-bib':''
+    };
+    Object.keys(d).forEach(function(k){ $(k).value = d[k]; });
+    $('f-nivel').value = 'primaria1';
+    document.querySelectorAll('input[name="instr"]').forEach(function(c){ c.checked = /observación|Producciones|Autoevaluación/.test(c.value); });
+    $('f-titulo').focus();
+  });
+
+  function copiarTexto(t){
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(t);
+    }
+    return new Promise(function(res, rej){
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.setAttribute('readonly',''); ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      ok ? res() : rej(new Error('copy'));
+    });
+  }
+  $('b-copiar').addEventListener('click', function(){
+    var t = $('doc').innerText.replace(/\n{3,}/g, '\n\n').trim();
+    copiarTexto(t).then(function(){
+      $('estado-copia').className = 'estado ok no-imprimir';
+      $('estado-copia').textContent = 'Copiado. Pegalo en tu procesador de textos.';
+    }).catch(function(){
+      $('estado-copia').className = 'estado err no-imprimir';
+      $('estado-copia').textContent = 'No se pudo copiar automáticamente. Seleccioná el texto y copialo con Ctrl+C.';
+    });
+  });
+
+  $('b-imprimir').addEventListener('click', function(){ window.print(); });
+  window.addEventListener('beforeprint', function(){ if (!$('resultado').hidden && $('doc').innerHTML) document.body.classList.add('imprimiendo'); });
+  window.addEventListener('afterprint', function(){ document.body.classList.remove('imprimiendo'); });
+
+
+  // Lista de espera (correo directo, sin terceros)
+  var DIR_LISTA = 'situacionfacil.es@gmail.com';
+  $('l-mailto').addEventListener('click', function(){
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({path:'lista-secuencia-didactica-ar', title:'Clic lista de espera', event:true});
+    }
+  });
+  $('l-copiar').addEventListener('click', function(){
+    copiarTexto(DIR_LISTA).then(function(){
+      $('l-estado').className = 'estado ok'; $('l-estado').textContent = 'Dirección copiada';
+    }).catch(function(){
+      $('l-estado').className = 'estado err'; $('l-estado').textContent = "No se pudo copiar. Seleccioná la dirección y copiala con Ctrl+C.";
+    });
+  });
+})();
+</script>
+</body>
+</html>
