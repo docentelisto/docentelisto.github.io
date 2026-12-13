@@ -195,6 +195,10 @@ main > section > h2:first-child,section.bloque > .cont > h2:first-child{margin-t
   .dl-nav{margin-right:.5rem}
   .dl-hero{padding-top:1.8rem}.dl-lead{font-size:1.02rem;margin-bottom:1.2rem}.dl-hero-acc{margin-bottom:1.6rem}
 }
+.dl-cab-saf .dl-nav{justify-content:flex-end;margin-right:.6rem}
+@media(max-width:720px){.dl-cab-saf .dl-nav-enl.dl-siempre{display:inline}}
+@media(max-width:539px){.dl-cab-saf .dl-nav-enl.dl-siempre{display:none}}
+@media(max-width:470px){.dl-cab-saf .dl-logo{white-space:normal;font-size:.92rem;line-height:1.15}.dl-cab-saf .dl-logo>span{max-width:9.5rem}.dl-cab-saf .dl-logo .dl-m1{display:block}}
 /* hero */
 .dl-hero{padding:3.6rem 0 0;text-align:center}
 .dl-ceja{display:inline-block;margin:0 0 .9rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dl-gris)}
@@ -309,13 +313,13 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
-<header class="dl-cab">
+<header class="dl-cab dl-cab-dl">
   <div class="dl-in dl-cab-in">
     <a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
     <nav class="dl-nav" aria-label="Principal">
       <details class="dl-menu">
         <summary>Herramientas gratis</summary>
-        <ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM <span>· México</span></a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje <span>· Perú</span></a></li><li><a href="/argentina/secuencia-didactica/" aria-current="page">Secuencia didáctica <span>· Argentina</span></a></li><li><a href="/espana/situacion-de-aprendizaje/">Situación de aprendizaje <span>· España</span></a></li><li class="dl-solo-movil"><a href="#lista">Lista de espera</a></li></ul>
+        <ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM <span>· México</span></a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje <span>· Perú</span></a></li><li><a href="/argentina/secuencia-didactica/" aria-current="page">Secuencia didáctica <span>· Argentina</span></a></li><li class="dl-solo-movil"><a href="#lista">Lista de espera</a></li></ul>
       </details>
       <a class="dl-nav-enl" href="#lista">Lista de espera</a>
     </nav>
@@ -623,8 +627,8 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
   <div class="dl-in">
     <div class="dl-pie-cols">
       <div class="dl-pie-marca"><a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
-        <p>Formatos gratis de planificación docente para México, Perú, Argentina y España.</p></div>
-      <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li><li><a href="/espana/situacion-de-aprendizaje/">Situación de aprendizaje (España)</a></li></ul></div>
+        <p>Formatos gratis de planificación docente para México, Perú y Argentina.</p></div>
+      <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li></ul></div>
       <div><h2>Docente Listo</h2><ul><li><a href="#lista">Lista de espera</a></li><li><a href="#ejemplo">Ejemplo completo</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li><li><a href="/">Todos los países</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a></li><li><a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a></li></ul></div>
     </div>

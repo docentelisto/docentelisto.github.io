@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Docente Listo · Planificador docente gratis por país</title>
-<meta name="description" content="Gratis para docentes: planeación didáctica NEM (México), sesión de aprendizaje (Perú), secuencia didáctica (Argentina) y situación de aprendizaje (España).">
+<meta name="description" content="Gratis para docentes: planeación didáctica NEM (México), sesión de aprendizaje (Perú) y secuencia didáctica (Argentina). Sin registro, con ejemplo completo.">
 <link rel="canonical" href="https://docentelisto.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Docente Listo">
@@ -13,9 +13,9 @@
 <meta property="og:image" content="https://docentelisto.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Docente Listo: planificación de clase para México, Perú, Argentina y España">
+<meta property="og:image:alt" content="Docente Listo: planificación de clase para México, Perú y Argentina">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:description" content="Elige tu país y arma tu planeación, sesión, secuencia o situación de aprendizaje en minutos. Gratis y sin registro.">
+<meta property="og:description" content="Elige tu país y arma tu planeación didáctica, sesión de aprendizaje o secuencia didáctica. Gratis y sin registro.">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://docentelisto.github.io/#web","name":"Docente Listo","url":"https://docentelisto.github.io/","inLanguage":"es","publisher":{"@id":"https://docentelisto.github.io/#org"}},{"@type":"Organization","@id":"https://docentelisto.github.io/#org","name":"Docente Listo","url":"https://docentelisto.github.io/","parentOrganization":{"@type":"Organization","name":"Operadora Digital","url":"https://operadoradigital.es/"}}]}</script>
 <style>
 :root{--azul:#1d4ed8;--azul-osc:#1e3a8a;--tinta:#1f2937;--suave:#4b5563;--linea:#d6dce6;--fondo:#fff}
@@ -24,6 +24,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica N
 a{color:var(--azul)}
 .paises{display:grid;grid-template-columns:1fr;gap:1rem;margin:0;padding:0;list-style:none}
 @media(min-width:760px){.paises{grid-template-columns:1fr 1fr;gap:1.2rem}}
+@media(min-width:1000px){.paises{grid-template-columns:repeat(3,1fr)}.paises .pais a{flex-direction:column;padding:1.1rem}.paises .pais .mini{width:100%;aspect-ratio:16/8;align-self:stretch}.paises .pais .mini img{height:100%;object-fit:cover;object-position:top}}
 .pais a{display:flex;gap:1rem;align-items:stretch;height:100%;background:#fff;border:1px solid var(--dl-borde);border-radius:16px;padding:1rem;text-decoration:none;color:var(--dl-texto);box-shadow:0 2px 14px rgba(22,19,63,.05);transition:border-color .15s,box-shadow .15s}
 .pais a:hover{border-color:var(--dl-azul);box-shadow:0 6px 24px rgba(22,19,63,.1)}
 .pais .mini{flex:none;width:112px;border-radius:10px;overflow:hidden;border:1px solid var(--dl-borde);background:var(--dl-banda);align-self:flex-start}
@@ -98,6 +99,10 @@ main > section > h2:first-child,section.bloque > .cont > h2:first-child{margin-t
   .dl-nav{margin-right:.5rem}
   .dl-hero{padding-top:1.8rem}.dl-lead{font-size:1.02rem;margin-bottom:1.2rem}.dl-hero-acc{margin-bottom:1.6rem}
 }
+.dl-cab-saf .dl-nav{justify-content:flex-end;margin-right:.6rem}
+@media(max-width:720px){.dl-cab-saf .dl-nav-enl.dl-siempre{display:inline}}
+@media(max-width:539px){.dl-cab-saf .dl-nav-enl.dl-siempre{display:none}}
+@media(max-width:470px){.dl-cab-saf .dl-logo{white-space:normal;font-size:.92rem;line-height:1.15}.dl-cab-saf .dl-logo>span{max-width:9.5rem}.dl-cab-saf .dl-logo .dl-m1{display:block}}
 /* hero */
 .dl-hero{padding:3.6rem 0 0;text-align:center}
 .dl-ceja{display:inline-block;margin:0 0 .9rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dl-gris)}
@@ -212,13 +217,13 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 </head>
 <body>
 <a class="salto" href="#paises">Saltar a los formatos</a>
-<header class="dl-cab">
+<header class="dl-cab dl-cab-dl">
   <div class="dl-in dl-cab-in">
     <a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
     <nav class="dl-nav" aria-label="Principal">
       <details class="dl-menu">
         <summary>Herramientas gratis</summary>
-        <ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM <span>· México</span></a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje <span>· Perú</span></a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica <span>· Argentina</span></a></li><li><a href="/espana/situacion-de-aprendizaje/">Situación de aprendizaje <span>· España</span></a></li></ul>
+        <ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM <span>· México</span></a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje <span>· Perú</span></a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica <span>· Argentina</span></a></li></ul>
       </details>
       
     </nav>
@@ -235,23 +240,19 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 </div></section>
 <section class="portada-sec" id="paises" aria-labelledby="t-paises"><div class="dl-in">
   <h2 id="t-paises" class="dl-titulo-c">Elige tu formato</h2>
-  <p class="dl-sub-c">Cuatro formatos, uno por país. Todos funcionan en tu navegador y traen un ejemplo completo.</p>
+  <p class="dl-sub-c">Tres formatos, uno por país. Todos funcionan en tu navegador y traen un ejemplo completo.</p>
 <ul class="paises">
 <li class="pais"><a href="/mexico/planeacion-didactica/">
-  <span class="mini"><picture><source type="image/webp" srcset="/mexico/planeacion-didactica/preview-mini.webp"><img src="/mexico/planeacion-didactica/preview-mini.png" width="240" height="300" alt="" loading="lazy" decoding="async"></picture></span>
+  <span class="mini"><picture><source type="image/webp" srcset="/mexico/planeacion-didactica/preview-mini.webp"><img src="/mexico/planeacion-didactica/preview-mini.png" width="480" height="600" alt="" loading="lazy" decoding="async"></picture></span>
   <span class="txt"><b>México</b><span class="que">Planeación didáctica (NEM)</span><small>Campos formativos, ejes articuladores, PDA y metodologías del Plan de Estudio 2022.</small><span class="ir">Empezar gratis <span aria-hidden="true">→</span></span></span>
 </a></li>
 <li class="pais"><a href="/peru/sesion-de-aprendizaje/">
-  <span class="mini"><picture><source type="image/webp" srcset="/peru/sesion-de-aprendizaje/preview-mini.webp"><img src="/peru/sesion-de-aprendizaje/preview-mini.png" width="240" height="300" alt="" loading="lazy" decoding="async"></picture></span>
+  <span class="mini"><picture><source type="image/webp" srcset="/peru/sesion-de-aprendizaje/preview-mini.webp"><img src="/peru/sesion-de-aprendizaje/preview-mini.png" width="480" height="600" alt="" loading="lazy" decoding="async"></picture></span>
   <span class="txt"><b>Perú</b><span class="que">Sesión de aprendizaje (CNEB)</span><small>Competencias, capacidades, desempeños, criterios y momentos de la sesión.</small><span class="ir">Empezar gratis <span aria-hidden="true">→</span></span></span>
 </a></li>
 <li class="pais"><a href="/argentina/secuencia-didactica/">
-  <span class="mini"><picture><source type="image/webp" srcset="/argentina/secuencia-didactica/preview-mini.webp"><img src="/argentina/secuencia-didactica/preview-mini.png" width="240" height="300" alt="" loading="lazy" decoding="async"></picture></span>
+  <span class="mini"><picture><source type="image/webp" srcset="/argentina/secuencia-didactica/preview-mini.webp"><img src="/argentina/secuencia-didactica/preview-mini.png" width="480" height="600" alt="" loading="lazy" decoding="async"></picture></span>
   <span class="txt"><b>Argentina</b><span class="que">Secuencia didáctica</span><small>Propósitos, contenidos con referencia a los NAP y clases con inicio, desarrollo y cierre.</small><span class="ir">Empezar gratis <span aria-hidden="true">→</span></span></span>
-</a></li>
-<li class="pais"><a href="/espana/situacion-de-aprendizaje/">
-  <span class="mini"><picture><source type="image/webp" srcset="/espana/situacion-de-aprendizaje/preview-mini.webp"><img src="/espana/situacion-de-aprendizaje/preview-mini.png" width="240" height="300" alt="" loading="lazy" decoding="async"></picture></span>
-  <span class="txt"><b>España</b><span class="que">Situación de aprendizaje (LOMLOE)</span><small>Competencias específicas, criterios, saberes básicos y descriptores del Perfil de salida.</small><span class="ir">Empezar gratis <span aria-hidden="true">→</span></span></span>
 </a></li>
 </ul>
 <p class="aviso">Docente Listo es una herramienta independiente: no está vinculada a ningún ministerio, secretaría ni autoridad educativa. Revisa siempre el resultado con la normativa que te aplica.</p>
@@ -261,9 +262,9 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
   <div class="dl-in">
     <div class="dl-pie-cols">
       <div class="dl-pie-marca"><a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
-        <p>Formatos gratis de planificación docente para México, Perú, Argentina y España.</p></div>
-      <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li><li><a href="/espana/situacion-de-aprendizaje/">Situación de aprendizaje (España)</a></li></ul></div>
-      <div><h2>Docente Listo</h2><ul><li><a href="/#paises">Elegir país</a></li><li><a href="/mexico/planeacion-didactica/#ejemplo">Ejemplo de México</a></li><li><a href="/peru/sesion-de-aprendizaje/#ejemplo">Ejemplo de Perú</a></li><li><a href="/argentina/secuencia-didactica/#ejemplo">Ejemplo de Argentina</a></li><li><a href="/espana/situacion-de-aprendizaje/#ejemplo">Ejemplo de España</a></li></ul></div>
+        <p>Formatos gratis de planificación docente para México, Perú y Argentina.</p></div>
+      <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li></ul></div>
+      <div><h2>Docente Listo</h2><ul><li><a href="/#paises">Elegir país</a></li><li><a href="/mexico/planeacion-didactica/#ejemplo">Ejemplo de México</a></li><li><a href="/peru/sesion-de-aprendizaje/#ejemplo">Ejemplo de Perú</a></li><li><a href="/argentina/secuencia-didactica/#ejemplo">Ejemplo de Argentina</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a></li><li><a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a></li></ul></div>
     </div>
     <div class="dl-pie-baja">
