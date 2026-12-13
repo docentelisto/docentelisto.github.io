@@ -110,7 +110,7 @@ button:hover{background:var(--azul-osc);border-color:var(--azul-osc);color:#fff}
 .tabla-ej th,.tabla-ej td{border:1px solid var(--linea);padding:.5rem .6rem;vertical-align:top;text-align:left}
 .tabla-ej th{background:#f1f5fd}
 .tabla-ej tbody th{width:30%}
-.tabla-scroll{overflow-x:auto}
+.tabla-scroll{overflow-x:auto}.pista-scroll{display:none;font-size:.9rem;color:#4b5563;margin:.2rem 0}@media(max-width:640px){.pista-scroll{display:block}}
 .fuentes li{margin:.35rem 0}
 details{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:.2rem 1rem;margin:.5rem 0}
 summary{cursor:pointer;font-weight:700;padding:.6rem 0}
@@ -302,7 +302,7 @@ footer a{color:var(--suave)}
       <p>Un caso inventado pero realista. La competencia está copiada del Currículo Nacional, y las capacidades y los desempeños del grado, del Programa curricular de Educación Primaria; lo demás es una propuesta que tendrás que adaptar a tus estudiantes.</p>
 
       <h3>I. Datos informativos</h3>
-      <div class="tabla-scroll">
+      <p class="pista-scroll" aria-hidden="true">Desliza la tabla hacia la derecha →</p><div class="tabla-scroll">
       <table class="tabla-ej kv"><tbody>
         <tr><th scope="row">Institución educativa</th><td>(nombre de tu I.E.)</td></tr>
         <tr><th scope="row">Grado y sección</th><td>4.&#8288;° grado «A» de primaria · ciclo IV</td></tr>
@@ -313,7 +313,7 @@ footer a{color:var(--suave)}
       </div>
 
       <h3>II. Propósito de aprendizaje</h3>
-      <div class="tabla-scroll">
+      <p class="pista-scroll" aria-hidden="true">Desliza la tabla hacia la derecha →</p><div class="tabla-scroll">
       <table class="tabla-ej kv"><tbody>
         <tr><th scope="row">Competencia</th><td>Resuelve problemas de cantidad</td></tr>
         <tr><th scope="row">Capacidades</th><td>• Traduce cantidades a expresiones numéricas<br>• Comunica su comprensión sobre los números y las operaciones<br>• Usa estrategias y procedimientos de estimación y cálculo<br>• Argumenta afirmaciones sobre las relaciones numéricas y las operaciones</td></tr>
@@ -327,14 +327,14 @@ footer a{color:var(--suave)}
       </div>
 
       <h3>III. Enfoque transversal</h3>
-      <div class="tabla-scroll">
+      <p class="pista-scroll" aria-hidden="true">Desliza la tabla hacia la derecha →</p><div class="tabla-scroll">
       <table class="tabla-ej kv"><tbody>
         <tr><th scope="row">Enfoque ambiental</th><td>Valor «Respeto a toda forma de vida». Acción observable: los estudiantes cuidan el biohuerto como espacio de aprendizaje y deciden juntos qué sembrar, valorando lo que saben sus familias sobre cultivos de la zona.</td></tr>
       </tbody></table>
       </div>
 
       <h3>IV. Momentos de la sesión</h3>
-      <div class="tabla-scroll">
+      <p class="pista-scroll" aria-hidden="true">Desliza la tabla hacia la derecha →</p><div class="tabla-scroll">
       <table class="tabla-ej apilar">
         <thead><tr><th scope="col">Momento</th><th scope="col">Actividades</th><th scope="col">Tiempo</th></tr></thead>
         <tbody>
@@ -349,7 +349,7 @@ footer a{color:var(--suave)}
       <p>Hojas rectangulares, papel cuadriculado, colores, regla, cinta métrica para medir el terreno real, cartel con el problema y lista de criterios.</p>
 
       <h3>VI. Lista de cotejo</h3>
-      <div class="tabla-scroll">
+      <p class="pista-scroll" aria-hidden="true">Desliza la tabla hacia la derecha →</p><div class="tabla-scroll">
       <table class="tabla-ej ancha">
         <thead><tr><th scope="col">Estudiante</th><th scope="col">Divide en partes iguales y lo comprueba</th><th scope="col">Escribe y explica la fracción de cada cultivo</th><th scope="col">Muestra una equivalencia</th><th scope="col">Suma y explica cuánto falta</th></tr></thead>
         <tbody><tr><td>1.</td><td></td><td></td><td></td><td></td></tr><tr><td>2.</td><td></td><td></td><td></td><td></td></tr><tr><td>3.</td><td></td><td></td><td></td><td></td></tr></tbody>
