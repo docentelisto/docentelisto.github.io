@@ -40,7 +40,7 @@
       "mainEntity": [
         {"@type": "Question", "name": "¿Qué es una planeación didáctica?", "acceptedAnswer": {"@type": "Answer", "text": "Es el documento en el que la maestra o el maestro organiza un proyecto o una serie de clases: qué se va a aprender, con qué actividades, en cuánto tiempo y cómo se va a evaluar. En la Nueva Escuela Mexicana parte del Plan de Estudio 2022 y del programa analítico de cada escuela; la SEP no impone un formato único."}},
         {"@type": "Question", "name": "¿Cómo hago mi planeación didáctica gratis aquí?", "acceptedAnswer": {"@type": "Answer", "text": "Elige el grado (la fase se pone sola), llena los apartados que tengas y da clic en «Generar planeación». Lo que dejes vacío sale con una orientación entre paréntesis. Después la copias para pegarla en Word o Google Docs, o la guardas en PDF con «Imprimir». Para ver cómo queda, usa «Llenar con el ejemplo»."}},
-        {"@type": "Question", "name": "¿Es gratis de verdad? ¿Tengo que registrarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, es gratis y no hay registro: no te pedimos cuenta ni correo para usar el formato ni para ver el ejemplo. El generador con IA que estamos preparando se anunciará a quienes estén en la lista de espera; hoy no tiene precio ni fecha."}},
+        {"@type": "Question", "name": "¿Es gratis de verdad? ¿Tengo que registrarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, es gratis y no hay registro: no te pedimos cuenta ni correo para usar el formato ni para ver el ejemplo. El generador con IA que estamos preparando todavía no está disponible; tiene un precio de lanzamiento previsto de 99 MXN (pago único) en preventa, sin fecha todavía, y en la preventa no se cobra nada ni se piden datos de pago."}},
         {"@type": "Question", "name": "¿Sirve para preescolar y secundaria?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Elige el grado y el formato pone la fase que le corresponde según el Plan de Estudio (de la fase 2, preescolar, a la fase 6, secundaria). El ejemplo es de primaria."}},
         {"@type": "Question", "name": "¿Es un formato oficial de la SEP?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es una herramienta independiente; no estamos vinculados a la SEP ni a ninguna autoridad educativa. Los nombres de campos formativos, ejes articuladores, fases y metodologías se tomaron de documentos de la SEP que enlazamos en la página. Si tu escuela o tu supervisión piden un formato propio, usa el suyo."}},
         {"@type": "Question", "name": "¿La IA va a hacer la planeación por mí?", "acceptedAnswer": {"@type": "Answer", "text": "No. Preparará un borrador para ahorrarte tiempo, pero quien conoce al grupo y a la comunidad eres tú: lo revisas, lo ajustas y decides. La NEM reconoce la autonomía profesional del magisterio."}},
@@ -320,7 +320,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 /* pie */
 .dl-pie{background:#fff;border-top:1px solid var(--dl-borde);padding:3rem 0 1.5rem;margin-top:0;font-size:.95rem;color:var(--dl-gris)}
 .dl-pie-cols{display:grid;grid-template-columns:1fr;gap:1.6rem}
-@media(min-width:760px){.dl-pie-cols{grid-template-columns:1.4fr 1.3fr 1fr .8fr}}
+@media(min-width:760px){.dl-pie-cols{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.dl-pie-cols{grid-template-columns:1.3fr 1fr 1.3fr 1fr .8fr}}
 .dl-pie h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dl-marino);margin:0 0 .7rem}
 .dl-pie ul{list-style:none;margin:0;padding:0}
 .dl-pie li{margin:.4rem 0}
@@ -332,6 +332,11 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
 .dl-pie-baja p{margin:.2rem 0}
 .dl-pie-baja a{text-decoration:underline}
 @media print{.dl-cab,.dl-pie,.dl-hero,.dl-prod,.dl-pasos,.dl-faq{display:none!important}.dl-banda{box-shadow:none;background:none}#herramienta form{box-shadow:none}.hoja,.doc{border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}}
+.dl-grados{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.dl-grados a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .9rem;border:1px solid var(--dl-borde);border-radius:999px;background:#fff;color:var(--dl-marino);font-weight:600;text-decoration:none}
+.dl-grados a:hover{border-color:var(--dl-azul)}
+.dl-pildora.grande{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:380px){.dl-cab-cta{padding:.5rem .7rem}.dl-pildora.grande{padding:.9rem 1.2rem}}
 </style>
 <script>window.goatcounter={path:function(p){return location.host+p}}</script>
 <script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -595,6 +600,12 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
     </div>
   </section>
 
+  <section id="por-grado" class="dl-sec" aria-labelledby="t-grado">
+    <h2 id="t-grado">Planeación didáctica por grado de primaria</h2>
+    <p>Para cada grado de primaria tienes una página con lo que dice el programa sintético de su fase en los cuatro campos formativos, un ejemplo de planeación completo y este formato con el grado ya elegido.</p>
+    <ul class="dl-grados" aria-label="Planeación por grado"><li><a href="1-grado/">1.º grado</a></li><li><a href="2-grado/">2.º grado</a></li><li><a href="3-grado/">3.º grado</a></li><li><a href="4-grado/">4.º grado</a></li><li><a href="5-grado/">5.º grado</a></li><li><a href="6-grado/">6.º grado</a></li></ul>
+  </section>
+
   <section id="que-es" class="dl-sec dl-banda" aria-labelledby="t-que">
     <h2 id="t-que">¿Qué lleva una planeación didáctica en la Nueva Escuela Mexicana?</h2>
     <p>Este formato recoge los apartados que más se repiten: datos generales, campo formativo, contenido y PDA, ejes articuladores, metodología con sus fases, evaluación formativa y adecuaciones. Lo llenas sin registro y te queda listo para copiar o imprimir.</p>
@@ -622,7 +633,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
     <div class="dl-acordeon">
       <details><summary>¿Qué es una planeación didáctica?</summary><p>Es el documento en el que la maestra o el maestro organiza un proyecto o una serie de clases: qué se va a aprender, con qué actividades, en cuánto tiempo y cómo se va a evaluar. En la Nueva Escuela Mexicana parte del Plan de Estudio 2022 y del programa analítico de cada escuela; la SEP no impone un formato único.</p></details>
       <details><summary>¿Cómo hago mi planeación didáctica gratis aquí?</summary><p>Elige el grado (la fase se pone sola), llena los apartados que tengas y da clic en «Generar planeación». Lo que dejes vacío sale con una orientación entre paréntesis. Después la copias para pegarla en Word o Google Docs, o la guardas en PDF con «Imprimir». Para ver cómo queda, usa «Llenar con el ejemplo».</p></details>
-      <details><summary>¿Es gratis de verdad? ¿Tengo que registrarme?</summary><p>Sí, es gratis y no hay registro: no te pedimos cuenta ni correo para usar el formato ni para ver el ejemplo. El generador con IA que estamos preparando se anunciará a quienes estén en la lista de espera; hoy no tiene precio ni fecha.</p></details>
+      <details><summary>¿Es gratis de verdad? ¿Tengo que registrarme?</summary><p>Sí, es gratis y no hay registro: no te pedimos cuenta ni correo para usar el formato ni para ver el ejemplo. El generador con IA que estamos preparando todavía no está disponible; tiene un precio de lanzamiento previsto de 99 MXN (pago único) en preventa, sin fecha todavía, y en la preventa no se cobra nada ni se piden datos de pago.</p></details>
       <details><summary>¿Sirve para preescolar y secundaria?</summary><p>Sí. Elige el grado y el formato pone la fase que le corresponde según el Plan de Estudio (de la fase 2, preescolar, a la fase 6, secundaria). El ejemplo es de primaria.</p></details>
       <details><summary>¿Es un formato oficial de la SEP?</summary><p>No. Es una herramienta independiente; no estamos vinculados a la SEP ni a ninguna autoridad educativa. Los nombres de campos formativos, ejes articuladores, fases y metodologías se tomaron de documentos de la SEP que enlazamos en la página. Si tu escuela o tu supervisión piden un formato propio, usa el suyo.</p></details>
       <details><summary>¿La IA va a hacer la planeación por mí?</summary><p>No. Preparará un borrador para ahorrarte tiempo, pero quien conoce al grupo y a la comunidad eres tú: lo revisas, lo ajustas y decides. La NEM reconoce la autonomía profesional del magisterio.</p></details>
@@ -637,6 +648,7 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
       <div class="dl-pie-marca"><a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
         <p>Formatos gratis de planificación docente para México, Perú y Argentina.</p></div>
       <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/">Planeación didáctica NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li></ul></div>
+      <div><h2>Planeación por grado</h2><ul><li><a href="/mexico/planeacion-didactica/1-grado/">1.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/2-grado/">2.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/3-grado/">3.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/4-grado/">4.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/5-grado/">5.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/6-grado/">6.º de primaria</a></li></ul></div>
       <div><h2>Docente Listo</h2><ul><li><a href="#lista">Lista de espera</a></li><li><a href="#ejemplo">Ejemplo completo</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li><li><a href="/">Todos los países</a></li></ul></div>
       <div><h2>Legal</h2><ul><li><a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a></li><li><a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a></li></ul></div>
     </div>
@@ -893,6 +905,11 @@ button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-
     });
   });
 
+  // Grado preseleccionado desde la URL (?grado=1 … 6), usado por las páginas de cada grado
+  try {
+    var gq = new URLSearchParams(location.search).get("grado");
+    if(gq && /^[1-6]$/.test(gq)){ $("p-grado").value = gq; }
+  } catch(e) {}
   actualizarFase();
 })();
 </script>
