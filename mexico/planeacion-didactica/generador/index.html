@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generador de planeación didáctica NEM gratis (primaria) | Docente Listo</title>
+<meta name="description" content="Elige grado, campo formativo, proyecto y contenido del programa sintético, y descarga tu planeación didáctica NEM completa en Word: PDA, ejes, metodología, secuencia por fases y lista de cotejo. Gratis y sin registro.">
+<link rel="canonical" href="https://docentelisto.github.io/mexico/planeacion-didactica/generador/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Docente Listo">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://docentelisto.github.io/mexico/planeacion-didactica/generador/">
+<meta property="og:title" content="Generador de planeación didáctica NEM gratis (primaria)">
+<meta property="og:description" content="Grado, campo formativo y contenido oficial → planeación didáctica completa en Word.">
+<meta property="og:image" content="https://docentelisto.github.io/mexico/planeacion-didactica/og.png">
+<meta name="twitter:image" content="https://docentelisto.github.io/mexico/planeacion-didactica/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d4ed8">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Generador de planeación didáctica NEM","url":"https://docentelisto.github.io/mexico/planeacion-didactica/generador/","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"es-MX","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Operadora Digital","url":"https://operadoradigital.es/"}}
+</script>
+<style>
+:root{--azul:#1d4ed8;--azul-osc:#1e3a8a;--tinta:#1f2937;--suave:#4b5563;--linea:#d6dce6;--papel:#fbfcfe;--fondo:#f3f5f9;--rengl:#e8edf6;--ok:#166534;--err:#b91c1c;--aviso:#fff7e0;--aviso-borde:#b45309}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;font-size:17px}
+a{color:var(--azul)}
+a:hover{color:var(--azul-osc)}
+:focus-visible{outline:3px solid #1e3a8a;outline-offset:2px}
+button:focus-visible,.cab-enlace:focus-visible{outline-color:#b45309}
+.salto{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem;z-index:10}
+.salto:focus{left:.5rem}
+.envoltura{max-width:980px;margin:0 auto;padding:0 1rem}
+header.cab{background:#fff;border-bottom:1px solid var(--linea)}
+header.cab .envoltura{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;flex-wrap:wrap}
+.marca{font-weight:700;color:var(--tinta);text-decoration:none;font-size:1rem}
+.marca span{color:var(--azul)}
+.cab-enlace{font-weight:600;font-size:.95rem;text-decoration:none;border:2px solid var(--azul);border-radius:8px;padding:.3rem .8rem;color:var(--azul)}
+.cab-enlace:hover{background:var(--azul);color:#fff}
+.heroe{padding:2.2rem 0 1rem}
+h1{font-size:clamp(1.65rem,4.2vw,2.35rem);line-height:1.2;margin:0 0 .8rem;letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.6rem);line-height:1.25;margin:2.4rem 0 .8rem}
+h3{font-size:1.1rem;margin:1.5rem 0 .4rem}
+.entrada{font-size:1.1rem;color:var(--suave);max-width:46rem;margin:0 0 1rem}
+.aviso{background:var(--aviso);border-left:5px solid var(--aviso-borde);padding:.7rem 1rem;border-radius:6px;margin:1rem 0;font-size:.98rem}
+.hoja{background:var(--papel);border:1px solid var(--linea);border-radius:10px;padding:1.2rem;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.cuaderno{background-image:linear-gradient(var(--rengl) 1px,transparent 1px);background-size:100% 1.9rem;background-color:#fff}
+fieldset{border:1px solid var(--linea);border-radius:8px;margin:0 0 1rem;padding:.8rem 1rem 1rem;background:#fff}
+legend{font-weight:700;padding:0 .4rem;color:var(--azul-osc)}
+label{display:block;font-weight:600;margin:.7rem 0 .25rem;font-size:.97rem}
+.ayuda{display:block;font-weight:400;color:var(--suave);font-size:.9rem;margin-top:.1rem}
+input[type=text],input[type=email],input[type=number],input[type=date],select,textarea{width:100%;font:inherit;font-size:1rem;padding:.55rem .6rem;border:1px solid #6b7280;border-radius:6px;background:#fff;color:var(--tinta)}
+textarea{min-height:5.2rem;resize:vertical}
+.rejilla{display:grid;grid-template-columns:1fr;gap:0 1rem}
+@media(min-width:700px){.rejilla.dos{grid-template-columns:1fr 1fr}.rejilla.tres{grid-template-columns:1fr 1fr 1fr}}
+.casillas{display:grid;grid-template-columns:1fr;gap:.2rem .8rem;margin-top:.3rem}
+@media(min-width:700px){.casillas{grid-template-columns:1fr 1fr}}
+.casillas label{font-weight:400;display:flex;gap:.5rem;align-items:flex-start;margin:.2rem 0}
+.casillas input{margin-top:.35rem;width:1.05rem;height:1.05rem;flex:none}
+.fase-info{font-size:.95rem;color:var(--azul-osc);background:#eef2ff;border-radius:6px;padding:.4rem .6rem;margin-top:.5rem}
+.botones{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 .3rem}
+button,.boton{font:inherit;font-weight:700;font-size:1rem;border-radius:8px;padding:.65rem 1.1rem;border:2px solid var(--azul);background:var(--azul);color:#fff;cursor:pointer}
+button.sec{background:#fff;color:var(--azul)}
+button:hover{background:var(--azul-osc);border-color:var(--azul-osc);color:#fff}
+.estado{min-height:1.4rem;font-size:.95rem;color:var(--ok);margin:.3rem 0}
+.nota-met{font-size:.92rem;color:var(--suave);margin:.4rem 0 0}
+#resultado[hidden]{display:none}
+.doc{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:1.2rem;margin-top:1rem;overflow-wrap:anywhere}
+.doc h3{margin:1.2rem 0 .4rem;color:var(--azul-osc);border-bottom:2px solid var(--azul);padding-bottom:.2rem}
+.doc h3:first-child{margin-top:0}
+.doc table{width:100%;border-collapse:collapse;font-size:.96rem}
+.doc th,.doc td{border:1px solid var(--linea);padding:.45rem .55rem;vertical-align:top;text-align:left}
+.doc th{background:#f1f5fd;width:32%;font-weight:600}
+.doc .pend{color:#8a4b00;font-style:italic}
+.doc p{margin:.3rem 0}
+.doc-titulo{font-size:1.25rem;font-weight:800;margin:0 0 .2rem}
+.doc-sub{color:var(--suave);margin:0 0 .8rem;font-size:.95rem}
+.ejemplo{border-left:5px solid var(--azul)}
+.etiqueta{display:inline-block;background:#eef2ff;color:var(--azul-osc);font-weight:700;font-size:.82rem;padding:.15rem .55rem;border-radius:999px;letter-spacing:.02em;text-transform:uppercase}
+.tabla-ej{width:100%;border-collapse:collapse;font-size:.96rem;margin:.5rem 0 1rem}
+.tabla-ej th,.tabla-ej td{border:1px solid var(--linea);padding:.5rem .6rem;vertical-align:top;text-align:left}
+.tabla-ej th{background:#f1f5fd}
+.tabla-scroll{overflow-x:auto}
+.fuentes li{margin:.35rem 0}
+details{background:#fff;border:1px solid var(--linea);border-radius:8px;padding:.2rem 1rem;margin:.5rem 0}
+summary{cursor:pointer;font-weight:700;padding:.6rem 0}
+.lista{background:#fff;border:2px solid var(--azul);border-radius:12px;padding:1.3rem}
+.lista h2{margin-top:0}
+a.boton{display:inline-block;text-decoration:none;font-weight:700;font-size:1rem;border-radius:8px;padding:.65rem 1.1rem;border:2px solid var(--azul);background:var(--azul);color:#fff}
+a.boton:hover{background:var(--azul-osc);border-color:var(--azul-osc);color:#fff}
+a.boton:focus-visible{outline-color:#b45309}
+button.mini{font-size:.9rem;padding:.3rem .7rem;margin-left:.3rem}
+.alt-correo{font-size:.97rem}
+.nota-priv{font-size:.88rem;color:var(--suave);margin-top:.8rem}
+#lista-msg{margin-top:.6rem;font-weight:600}
+#lista-msg.ok{color:var(--ok)}
+#lista-msg.mal{color:var(--err)}
+footer{margin-top:3rem;padding:1.5rem 0;border-top:1px solid var(--linea);background:#fff;font-size:.95rem;color:var(--suave)}
+footer a{color:var(--suave)}
+@media(max-width:600px){
+  .doc table,.doc tbody,.doc tr,.doc th,.doc td{display:block;width:auto}
+  .doc tr{border:1px solid var(--linea);border-bottom:0}
+  .doc tbody{border-bottom:1px solid var(--linea)}
+  .doc th,.doc td{border:0}
+  .doc th{border-bottom:1px solid var(--linea)}
+  .kv,.kv tbody,.kv tr,.kv th,.kv td{display:block;width:auto!important}
+  .kv tr{border:1px solid var(--linea);border-bottom:0}
+  .kv{border-bottom:1px solid var(--linea)}
+  .tabla-ej.kv th,.tabla-ej.kv td{border:0}
+  .tabla-ej.kv th{border-bottom:1px solid var(--linea)}
+  .apilar thead{display:none}
+  .apilar,.apilar tbody,.apilar tr,.apilar td{display:block;width:auto}
+  .apilar tr{border:1px solid var(--linea);margin-bottom:.6rem}
+  .tabla-ej.apilar td{border:0;border-bottom:1px solid var(--linea)}
+  .tabla-ej.apilar td:last-child{border-bottom:0}
+  .apilar td[data-l]::before{content:attr(data-l);display:block;font-weight:700;font-size:.85rem;color:var(--azul-osc)}
+}
+.ancha{min-width:560px}
+@media print{
+  html.hay-doc body>*:not(main){display:none!important}
+  html.hay-doc main>*:not(#herramienta){display:none!important}
+  html.hay-doc #herramienta>*:not(#resultado){display:none!important}
+  html.hay-doc #resultado>*:not(.doc){display:none!important}
+  body{background:#fff;font-size:11.5pt;color:#000}
+  .doc{border:0;padding:0;margin:0}
+  .doc th{background:#eef1f6!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .doc tr{page-break-inside:avoid;break-inside:avoid}
+  .doc h3{break-after:avoid;page-break-after:avoid}
+  header.cab,footer,.lista,.botones,.salto{display:none!important}
+  a{color:#000;text-decoration:none}
+  @page{margin:1.6cm}
+}@font-face{font-family:"Caveat";src:url("caveat-sub.woff2") format("woff2");font-weight:400 700;font-display:swap}
+/* ===== Estilo Docente Listo v2 (13/12/2026) ===== */
+:root{--dl-marino:#16133f;--dl-azul:#2563eb;--dl-azul-h:#1d4ed8;--dl-banda:#f5f7fb;--dl-borde:#e5e7eb;--dl-gris:#4b5563;--dl-texto:#374151;--dl-nar:#e85d3a}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:#fff;color:var(--dl-texto)}
+h1,h2,h3{color:var(--dl-marino)}
+h1{font-weight:800;letter-spacing:-.025em}
+h2{font-weight:800;letter-spacing:-.02em}
+[id]{scroll-margin-top:84px}
+.envoltura,.cont,.dl-in{max-width:1100px}
+.dl-in{margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--dl-marino);outline-offset:2px}
+/* bandas a todo el ancho */
+.dl-banda{background:var(--dl-banda);box-shadow:0 0 0 100vmax var(--dl-banda);clip-path:inset(0 -100vmax)}
+.dl-sec{padding:3.5rem 0}
+section.bloque{border-top:0;padding:3.5rem 0}
+main > section > h2:first-child,section.bloque > .cont > h2:first-child{margin-top:0}
+/* cabecera */
+.dl-cab{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--dl-borde)}
+.dl-cab-in{display:flex;align-items:center;gap:1rem;min-height:64px}
+.dl-logo{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.08rem;color:var(--dl-marino);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.dl-logo b{color:var(--dl-azul);font-weight:800}
+.dl-logo:hover{color:var(--dl-marino)}
+.dl-nav{display:flex;align-items:center;gap:1.3rem;margin-left:1.2rem;flex:1}
+.dl-nav-enl{color:var(--dl-texto);text-decoration:none;font-weight:600;font-size:.97rem}
+.dl-nav-enl:hover{color:var(--dl-azul)}
+.dl-menu{position:relative;background:none;border:0;padding:0;margin:0;border-radius:0}
+.dl-menu summary{list-style:none;cursor:pointer;color:var(--dl-texto);font-weight:600;font-size:.97rem;padding:.4rem 0;display:flex;align-items:center;gap:.35rem}
+.dl-menu summary::-webkit-details-marker{display:none}
+.dl-menu summary::after{content:"";width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:.15rem}
+.dl-menu[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.dl-menu ul{position:absolute;left:0;top:calc(100% + .5rem);min-width:290px;margin:0;padding:.4rem;list-style:none;background:#fff;border:1px solid var(--dl-borde);border-radius:12px;box-shadow:0 12px 32px rgba(22,19,63,.12)}
+.dl-menu li a{display:block;padding:.55rem .75rem;border-radius:8px;color:var(--dl-marino);text-decoration:none;font-weight:600;font-size:.96rem}
+.dl-menu li a span{color:var(--dl-gris);font-weight:400}
+.dl-menu li a:hover,.dl-menu li a[aria-current]{background:var(--dl-banda)}
+.dl-solo-movil{display:none}
+.dl-pildora{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;background:var(--dl-azul);color:#fff;border:0;border-radius:999px;padding:.7rem 1.35rem;font:inherit;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;min-height:44px;white-space:nowrap;box-shadow:0 1px 2px rgba(22,19,63,.15)}
+.dl-pildora:hover{background:var(--dl-azul-h);color:#fff}
+.dl-pildora.grande{font-size:1.1rem;padding:.95rem 1.9rem}
+.dl-sec-btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;background:var(--dl-marino);color:#fff;border-radius:10px;padding:.7rem 1.25rem;font-weight:700;text-decoration:none;min-height:44px}
+.dl-sec-btn:hover{background:#2a2566;color:#fff}
+.dl-cab-cta{margin-left:auto;font-size:.95rem;padding:.55rem 1.1rem}
+@media(max-width:720px){
+  .dl-nav{margin-left:.4rem;gap:.8rem}
+  .dl-nav-enl{display:none}
+  .dl-solo-movil{display:block;border-top:1px solid var(--dl-borde);margin-top:.3rem;padding-top:.3rem}
+  .dl-menu ul{position:fixed;left:12px;right:12px;top:64px;min-width:0}
+}
+@media(max-width:430px){
+  .dl-cab-in{gap:.5rem}
+  .dl-logo{font-size:1rem}.dl-logo-ico{width:24px;height:24px}
+  .dl-menu summary{font-size:0;gap:0}
+  .dl-cab .dl-in{padding:0 14px}.dl-cab-in{gap:.35rem}.dl-nav{margin-left:.2rem}
+  .dl-menu summary::before{content:"Formatos";font-size:.92rem}
+  .dl-cab-cta{font-size:.9rem;padding:.5rem .85rem}
+  .dl-cab-cta .dl-largo{display:none}
+  .dl-nav{margin-right:.5rem}
+  .dl-hero{padding-top:1.8rem}.dl-lead{font-size:1.02rem;margin-bottom:1.2rem}.dl-hero-acc{margin-bottom:1.6rem}
+}
+.dl-cab-saf .dl-nav{justify-content:flex-end;margin-right:.6rem}
+@media(max-width:720px){.dl-cab-saf .dl-nav-enl.dl-siempre{display:inline}}
+@media(max-width:539px){.dl-cab-saf .dl-nav-enl.dl-siempre{display:none}}
+@media(max-width:470px){.dl-cab-saf .dl-logo{white-space:normal;font-size:.92rem;line-height:1.15}.dl-cab-saf .dl-logo>span{max-width:9.5rem}.dl-cab-saf .dl-logo .dl-m1{display:block}}
+/* hero */
+.dl-hero{padding:3.6rem 0 0;text-align:center}
+.dl-ceja{display:inline-block;margin:0 0 .9rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dl-gris)}
+.dl-hero h1{font-size:clamp(2rem,5.2vw,3.35rem);line-height:1.08;margin:0 auto .9rem;max-width:20ch}
+.dl-micro{font-weight:700;color:var(--dl-marino);margin:0 0 .7rem;font-size:1.05rem}
+.dl-lead{font-size:1.13rem;color:var(--dl-gris);max-width:44rem;margin:0 auto 1.6rem}
+.dl-hero-acc{display:flex;flex-direction:column;align-items:center;gap:.6rem;margin:0 0 2.4rem}
+.dl-nota{font-size:.93rem;color:var(--dl-gris);margin:0}
+.dl-vista{margin:0 auto;max-width:620px;position:relative}
+.dl-marco{position:relative;background:#fff;border:1px solid var(--dl-borde);border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -2px 30px rgba(22,19,63,.08),0 1px 2px rgba(22,19,63,.06);padding:14px 14px 0;overflow:hidden;aspect-ratio:620/430}
+.dl-marco::before{content:"";display:block;height:10px;margin:0 0 12px;background:radial-gradient(circle,#d1d5db 4px,transparent 4.5px) 0 0/16px 10px repeat-x;width:48px}
+.dl-marco img{display:block;width:100%;height:auto;border-radius:6px 6px 0 0;border:1px solid #eef0f4}
+.dl-marco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff)}
+.dl-vista figcaption{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:2;background:#fff;border:1px solid var(--dl-borde);border-radius:999px;padding:.3rem .9rem;font-size:.86rem;color:var(--dl-gris);white-space:nowrap;box-shadow:0 2px 8px rgba(22,19,63,.08)}
+.dl-hero .aviso{margin:0 auto;max-width:none;text-align:center;background:none;border:0;border-top:1px solid var(--dl-borde);border-radius:0;padding:1rem 0 1.2rem;font-size:.92rem;color:var(--dl-gris)}
+.dl-hero .aviso strong{color:var(--dl-marino)}
+@media(max-width:560px){.dl-hero{padding-top:2.4rem}.dl-vista figcaption{white-space:normal;width:max-content;max-width:88%;text-align:center}.dl-marco{aspect-ratio:620/520}}
+/* pasos */
+.dl-pasos{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;grid-template-columns:1fr;gap:.8rem;counter-reset:paso}
+@media(min-width:760px){.dl-pasos{grid-template-columns:repeat(3,1fr);gap:1rem}}
+.dl-pasos li{counter-increment:paso;display:flex;gap:.85rem;align-items:flex-start;background:#fff;border:1px solid var(--dl-borde);border-radius:14px;padding:1rem 1.1rem;box-shadow:0 1px 3px rgba(22,19,63,.05)}
+.dl-pasos .dl-ico{flex:none;width:42px;height:42px;padding:9px;border-radius:12px;background:#eaf1ff;color:var(--dl-azul-h)}
+.dl-pasos b{display:block;color:var(--dl-marino);font-size:1.02rem;line-height:1.3}
+.dl-pasos b::before{content:counter(paso) ". "}
+.dl-pasos span{display:block;color:var(--dl-gris);font-size:.94rem;line-height:1.45;margin-top:.15rem}
+.dl-titulo-c{text-align:center;font-size:clamp(1.7rem,3.8vw,2.4rem);line-height:1.15;margin:0 auto .7rem;max-width:24ch}
+.dl-sub-c{text-align:center;color:var(--dl-gris);max-width:42rem;margin:0 auto 2rem;font-size:1.06rem}
+/* formulario: tarjeta blanca limpia */
+#herramienta form{background:#fff!important;background-image:none!important;border:1px solid var(--dl-borde);border-radius:16px;padding:1.6rem;box-shadow:0 4px 24px rgba(22,19,63,.06)}
+#herramienta > h2:first-child,#herramienta > .cont > h2:first-child{text-align:center;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+#herramienta > p,#herramienta > .cont > p{text-align:center;max-width:46rem;margin-left:auto;margin-right:auto;color:var(--dl-gris)}
+#herramienta fieldset{background:#fff;border:1px solid var(--dl-borde);border-radius:12px;padding:1rem 1.1rem 1.1rem}
+#herramienta legend{color:var(--dl-marino);font-weight:800}
+input[type=text],input[type=email],input[type=number],input[type=date],select,textarea{border:1px solid #6b7280;border-radius:10px}
+input:focus,select:focus,textarea:focus{border-color:var(--dl-azul)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--dl-azul);outline-offset:1px}
+@media(max-width:480px){#herramienta form{padding:1rem}#herramienta > h2:first-child,#herramienta > .cont > h2:first-child{text-align:center;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+#herramienta > p,#herramienta > .cont > p{text-align:center;max-width:46rem;margin-left:auto;margin-right:auto;color:var(--dl-gris)}
+#herramienta fieldset{padding:.8rem .8rem 1rem}}
+/* botones de la herramienta */
+#herramienta button,#herramienta .btn,a.boton,.dl-prod .btn{border-radius:999px}
+#herramienta button[type=submit],#herramienta button:not(.sec),#herramienta .btn:not(.sec),a.boton,.dl-prod a.btn:not(.sec){background:var(--dl-azul);border-color:var(--dl-azul);color:#fff}
+#herramienta button[type=submit]:hover,#herramienta button:not(.sec):hover,#herramienta .btn:not(.sec):hover,a.boton:hover{background:var(--dl-azul-h);border-color:var(--dl-azul-h)}
+#herramienta button.sec,#herramienta .btn.sec,.dl-prod button.sec,.dl-prod .btn.sec{background:#fff;color:var(--dl-marino);border-color:#9ca3af}
+#herramienta button.sec:hover,#herramienta .btn.sec:hover,.dl-prod button.sec:hover,.dl-prod .btn.sec:hover{background:var(--dl-banda);color:var(--dl-marino);border-color:var(--dl-marino)}
+button:focus-visible,.btn:focus-visible,a.boton:focus-visible,.dl-pildora:focus-visible,.dl-sec-btn:focus-visible{outline:3px solid var(--dl-marino);outline-offset:3px}
+/* documento y ejemplo: hoja blanca, sin cuaderno */
+.hoja,.doc{background:#fff!important;background-image:none!important;border:1px solid var(--dl-borde);border-radius:14px;box-shadow:0 2px 14px rgba(22,19,63,.05)}
+.hoja{padding:1.6rem}
+@media(max-width:480px){.hoja{padding:1.1rem}}
+.ejemplo{border-left:1px solid var(--dl-borde)}
+.cuaderno{background-image:none}
+/* bloque de producto */
+.dl-prod{text-align:left}
+.dl-prod .dl-ceja{display:block;text-align:center}
+.dl-nota-mano{position:relative;max-width:900px;margin:2.2rem auto .4rem;height:64px}
+.dl-nota-mano p{position:absolute;left:4%;top:0;margin:0;font-family:"Caveat","Segoe Print","Bradley Hand","Chalkboard SE",cursive;font-size:1.6rem;font-weight:600;line-height:1.1;color:var(--dl-marino);transform:rotate(-3deg);white-space:nowrap}
+.dl-nota-mano svg{position:absolute;left:calc(4% + 30px);top:30px;width:70px;height:46px;color:var(--dl-marino)}
+@media(max-width:719px){.dl-cal .dl-agenda{min-height:0}.dl-cal.ia .dl-agenda{background:none}.dl-nota-mano{height:auto;margin-top:1.6rem;padding-bottom:2.6rem}.dl-nota-mano p{position:static;white-space:normal;text-align:center}.dl-nota-mano svg{left:50%;top:auto;bottom:0;transform:translateX(-50%) rotate(20deg);width:56px;height:38px}}
+.dl-comp{display:grid;grid-template-columns:1fr;gap:1.2rem;max-width:900px;margin:0 auto}
+@media(min-width:720px){.dl-comp{grid-template-columns:1fr 1fr}}
+.dl-cal{background:#fff;border:1px solid var(--dl-borde);border-radius:16px;box-shadow:0 4px 20px rgba(22,19,63,.06);padding:1.2rem 1.2rem 1rem;display:flex;flex-direction:column}
+.dl-cal h3{margin:0 0 .15rem;font-size:1.15rem;display:flex;align-items:center;gap:.5rem}
+.dl-cal h3 .dl-pt{width:.7rem;height:.7rem;border-radius:50%;background:var(--dl-azul);flex:none}
+.dl-cal.mano h3 .dl-pt{background:var(--dl-nar)}
+.dl-cal .dl-cal-sub{margin:0 0 .8rem;font-size:.9rem;color:var(--dl-gris)}
+.dl-agenda{list-style:none;margin:0;padding:6px 8px;border:1px solid #eef0f4;border-radius:10px;min-height:22.5rem;background:repeating-linear-gradient(#fff 0,#fff calc(2.75rem - 1px),#eef0f4 calc(2.75rem - 1px),#eef0f4 2.75rem);display:flex;flex-direction:column;gap:6px}
+.dl-agenda li{border-radius:8px;padding:.5rem .7rem;font-size:.93rem;font-weight:600;line-height:1.3;min-height:calc(2.75rem - 6px);display:flex;align-items:center}
+.dl-agenda .az{background:#eaf1ff;border-left:4px solid var(--dl-azul);color:#1e3a8a}
+.dl-agenda .na{background:#fdebe5;border-left:4px solid var(--dl-nar);color:#7c2d12}
+.dl-cal ul.dl-pros{list-style:none;margin:.9rem 0 0;padding:0;font-size:.95rem}
+.dl-pros li{padding:.25rem 0 .25rem 1.5rem;position:relative}
+.dl-pros li::before{content:"";position:absolute;left:.15rem;top:.62rem;width:.75rem;height:.4rem;border-left:2px solid var(--dl-azul);border-bottom:2px solid var(--dl-azul);transform:rotate(-45deg)}
+.dl-cal.mano .dl-pros li::before{width:.7rem;height:.7rem;top:.5rem;border:0;transform:none;background:linear-gradient(45deg,transparent 43%,var(--dl-nar) 43%,var(--dl-nar) 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,var(--dl-nar) 43%,var(--dl-nar) 57%,transparent 57%)}
+.dl-acc{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin:2rem 0 1rem}
+.dl-prod .dl-mas{max-width:640px;margin:0 auto;text-align:center;font-size:.95rem;color:var(--dl-gris)}
+.dl-prod .dl-mas p{margin:.4rem 0}
+.dl-prod .dl-mas .btn,.dl-prod .dl-mas button{font-size:.9rem;padding:.35rem .9rem;min-height:0;margin-left:.3rem}
+.dl-pasos-prox li{background:transparent;border:2px dashed #c7cdd8;box-shadow:none}
+.dl-pasos-prox .dl-ico{background:#fff;border:1px solid var(--dl-borde)}
+.dl-prox{display:inline-block;font-style:normal;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1e3a8a;background:#eaf1ff;border-radius:999px;padding:.1rem .55rem;margin:0 0 .3rem}
+.dl-cal h3 .dl-cuando{font-size:.85rem;font-weight:600;color:var(--dl-gris)}
+.dl-cal h3{flex-wrap:wrap}
+/* FAQ */
+.dl-faq h2{text-align:center;font-size:clamp(1.7rem,3.8vw,2.4rem);margin:0 0 1.8rem}
+.dl-faq .dl-acordeon{max-width:780px;margin:0 auto;border-top:1px solid var(--dl-borde)}
+.dl-faq details{background:none;border:0;border-bottom:1px solid var(--dl-borde);border-radius:0;margin:0;padding:0}
+.dl-faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem .2rem;font-weight:700;color:var(--dl-marino);font-size:1.06rem}
+.dl-faq summary::-webkit-details-marker{display:none}
+.dl-faq summary::after{content:"+";flex:none;font-size:1.5rem;font-weight:400;line-height:1;color:var(--dl-gris)}
+.dl-faq details[open] summary::after{content:"−"}
+.dl-faq details p{margin:0 .2rem 1.1rem;color:var(--dl-texto)}
+.dl-faq .aviso{max-width:780px;margin:1.6rem auto 0}
+/* pie */
+.dl-pie{background:#fff;border-top:1px solid var(--dl-borde);padding:3rem 0 1.5rem;margin-top:0;font-size:.95rem;color:var(--dl-gris)}
+.dl-pie-cols{display:grid;grid-template-columns:1fr;gap:1.6rem}
+@media(min-width:760px){.dl-pie-cols{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.dl-pie-cols{grid-template-columns:1.3fr 1fr 1.3fr 1fr .8fr}}
+.dl-pie h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dl-marino);margin:0 0 .7rem}
+.dl-pie ul{list-style:none;margin:0;padding:0}
+.dl-pie li{margin:.4rem 0}
+.dl-pie a{color:var(--dl-gris);text-decoration:none}
+.dl-pie a:hover{color:var(--dl-azul);text-decoration:underline}
+.dl-pie .dl-logo{color:var(--dl-marino)}
+.dl-pie-marca p{margin:.7rem 0 0;max-width:26ch}
+.dl-pie-baja{border-top:1px solid var(--dl-borde);margin-top:2rem;padding-top:1.1rem;font-size:.9rem}
+.dl-pie-baja p{margin:.2rem 0}
+.dl-pie-baja a{text-decoration:underline}
+@media print{.dl-cab,.dl-pie,.dl-hero,.dl-prod,.dl-pasos,.dl-faq{display:none!important}.dl-banda{box-shadow:none;background:none}#herramienta form{box-shadow:none}.hoja,.doc{border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}}
+.dl-grados{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none}
+.dl-grados a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .9rem;border:1px solid var(--dl-borde);border-radius:999px;background:#fff;color:var(--dl-marino);font-weight:600;text-decoration:none}
+.dl-grados a:hover{border-color:var(--dl-azul)}
+.dl-pildora.grande{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:380px){.dl-cab-cta{padding:.5rem .7rem}.dl-pildora.grande{padding:.9rem 1.2rem}}
+</style>
+<style>
+[hidden]{display:none!important}
+.g-paso{margin:1.6rem 0 .6rem;font-size:1.15rem}
+.g-paso span{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:#1e3a8a;color:#fff;font-size:.95rem;margin-right:.45rem}
+.g-fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.g-fila label,.g-propio label{display:block;font-weight:600;margin-bottom:.25rem}
+.g-fila select,.g-fila input,.g-propio input,.g-propio textarea{width:100%;font:inherit;padding:.55rem .65rem;border:1px solid #c7ccd6;border-radius:8px;background:#fff}
+.g-retos{display:grid;gap:10px}
+.g-reto{display:flex;gap:.6rem;align-items:flex-start;background:#fff;border:1px solid #d7dbe3;border-radius:12px;padding:.75rem .9rem;cursor:pointer}
+.g-reto:has(input:checked){border-color:#1d4ed8;box-shadow:0 0 0 2px #c7d2fe}
+.g-reto b{display:block}.g-reto small{display:block;color:#4b5563;font-size:.93rem;line-height:1.4}
+.g-reto input,.g-chk input{margin-top:.3rem;flex:0 0 auto;width:1.1rem;height:1.1rem}
+.g-caja{max-height:430px;overflow:auto;background:#fff;border:1px solid #d7dbe3;border-radius:12px;padding:.4rem .9rem}
+.g-grupo{border:0;padding:0;margin:.7rem 0}
+.g-grupo legend{font-weight:700;padding:0;margin-bottom:.3rem;font-size:.97rem}
+.g-grupo legend span{font-weight:400;color:#4b5563}
+.g-chk{display:flex;gap:.55rem;align-items:flex-start;padding:.3rem 0;font-size:.95rem;line-height:1.45;cursor:pointer}
+.g-cuenta{font-size:.92rem;color:#4b5563;margin:.3rem 0 0}
+.g-propio{display:grid;gap:10px;background:#fff;border:1px solid #d7dbe3;border-radius:12px;padding:.9rem}
+.g-error{color:#991b1b;font-weight:600}
+.g-acc{display:flex;flex-wrap:wrap;gap:10px;margin:1rem 0}
+.g-acc button{font:inherit;cursor:pointer;max-width:100%;white-space:normal;text-align:center}
+#g-doc{background:#fff;border:1px solid #d7dbe3;border-radius:12px;padding:1.4rem 1.5rem;margin-top:.6rem}
+#g-doc h2.d-tit{margin-top:0;font-size:1.35rem}
+#g-doc h3{font-size:1.05rem;margin:1.3rem 0 .4rem;color:#1e3a8a}
+.d-tabla{border-collapse:collapse;width:100%;font-size:.95rem}
+.d-tabla th,.d-tabla td{border:1px solid #d7dbe3;padding:.45rem .55rem;text-align:left;vertical-align:top}
+.d-tabla th{background:#f3f4f8}
+.d-desc{display:block;color:#4b5563;font-size:.9rem}
+.d-peq{font-size:.9rem}
+.d-aviso{font-size:.85rem;color:#4b5563;border-top:1px solid #e5e7eb;padding-top:.7rem;margin-top:1.2rem}
+.g-oferta{background:#eef2ff;border:1px solid #c7d2fe;border-radius:12px;padding:1rem 1.1rem;margin-top:1.2rem}
+.g-oferta h3{margin:.1rem 0 .4rem}
+.g-tablawrap{overflow-x:auto}
+@media print{header,footer,.no-imprimir,.g-oferta,.salto{display:none!important}body{background:#fff}#g-doc{border:0;padding:0}main .bloque{padding:0}}
+</style>
+<script>window.goatcounter={path:function(p){return location.host+p}}</script>
+<script data-goatcounter="https://operadoradigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="salto" href="#g-form">Saltar al generador</a>
+<header class="dl-cab dl-cab-dl">
+  <div class="dl-in dl-cab-in">
+    <a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
+    <nav class="dl-nav" aria-label="Principal">
+      <details class="dl-menu">
+        <summary>Herramientas gratis</summary>
+        <ul><li><a href="/mexico/planeacion-didactica/generador/" aria-current="page">Generador de planeación NEM <span>· México</span></a></li><li><a href="/mexico/planeacion-didactica/">Formato libre NEM <span>· México</span></a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje <span>· Perú</span></a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica <span>· Argentina</span></a></li><li class="dl-solo-movil"><a href="/mexico/planeacion-didactica/#lista">Lista de espera</a></li></ul>
+      </details>
+      <a class="dl-nav-enl" href="/mexico/planeacion-didactica/#lista">Lista de espera</a>
+    </nav>
+    <a class="dl-pildora dl-cab-cta" href="#g-form"><span>Empezar<span class="dl-largo"> gratis</span></span> <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+<main id="contenido" class="envoltura">
+<section class="dl-hero dl-banda" aria-labelledby="t-h1">
+  <p class="dl-ceja">Primaria · Nueva Escuela Mexicana · Programas sintéticos 2024</p>
+  <h1 id="t-h1">Generador de planeación didáctica NEM</h1>
+  <p class="dl-micro">Sin registro. Sin correo. Gratis.</p>
+  <p class="dl-lead">Eliges grado, campo formativo y proyecto; el contenido y los PDA salen tal cual del programa sintético de tu fase. Te da la planeación completa: datos generales, ejes articuladores, metodología con sus fases, actividades, recursos, evaluación formativa con lista de cotejo y adecuaciones. La descargas en Word, la copias o la guardas en PDF.</p>
+  <p class="aviso"><strong>Herramienta independiente, no oficial.</strong> El contenido y los PDA son los de los Programas Sintéticos de las Fases 3, 4 y 5 (SEP, 2024). Contextualiza siempre el resultado con el programa analítico de tu escuela.</p>
+</section>
+
+<section class="bloque" aria-labelledby="t-gen">
+<h2 id="t-gen" style="position:absolute;left:-9999px">Generador</h2>
+<form id="g-form" class="no-imprimir" novalidate>
+  <h3 class="g-paso"><span>1</span>Grado y campo formativo</h3>
+  <div class="g-fila">
+    <div><label for="g-grado">Grado</label><select id="g-grado"><option value="1">1.º de primaria</option><option value="2">2.º de primaria</option><option value="3">3.º de primaria</option><option value="4" selected>4.º de primaria</option><option value="5">5.º de primaria</option><option value="6">6.º de primaria</option></select></div>
+    <div><label for="g-campo">Campo formativo</label><select id="g-campo"><option value="LEN">Lenguajes</option><option value="SPC">Saberes y Pensamiento Científico</option><option value="ENS">Ética, Naturaleza y Sociedades</option><option value="HYC">De lo Humano y lo Comunitario</option></select></div>
+  </div>
+
+  <h3 class="g-paso"><span>2</span>Proyecto</h3>
+  <div class="g-retos" id="g-proy"></div>
+  <div class="g-propio" id="g-propio" hidden>
+    <div><label for="g-titulo">Nombre del proyecto</label><input id="g-titulo" type="text" placeholder="Ej.: El huerto de la escuela"></div>
+    <div><label for="g-sit">Situación o problemática de la comunidad</label><textarea id="g-sit" rows="2" placeholder="Qué pasa en el aula, la escuela o la comunidad que da sentido al proyecto"></textarea></div>
+    <div><label for="g-prod">Producto</label><input id="g-prod" type="text" placeholder="Ej.: Huerto escolar con letreros y calendario de riego"></div>
+  </div>
+  <div class="g-fila" id="g-met-fila" hidden>
+    <div><label for="g-met">Metodología sociocrítica</label><select id="g-met"><option value="pc">Aprendizaje basado en proyectos comunitarios</option><option value="steam">Aprendizaje basado en indagación (STEAM como enfoque)</option><option value="abp">Aprendizaje basado en problemas (ABP)</option><option value="as">Aprendizaje servicio (AS)</option></select></div>
+  </div>
+
+  <h3 class="g-paso"><span>3</span>Contenido y PDA</h3>
+  <div class="g-fila"><div><label for="g-cont">Contenido del programa sintético</label><select id="g-cont"></select></div></div>
+  <p class="g-cuenta">PDA del grado, texto literal. Marcados: <b id="g-n-pda">0</b></p>
+  <div class="g-caja" id="g-pda"></div>
+
+  <h3 class="g-paso"><span>4</span>Ejes articuladores</h3>
+  <div class="g-caja" id="g-ejes"></div>
+
+  <h3 class="g-paso"><span>5</span>Datos de tu grupo (opcional)</h3>
+  <div class="g-fila">
+    <div><label for="g-titulo-otro">Otro nombre del proyecto</label><input id="g-titulo-otro" type="text" placeholder="Si quieres cambiar el propuesto"></div>
+    <div><label for="g-escuela">Escuela y CCT</label><input id="g-escuela" type="text" placeholder="Ej.: Esc. Prim. Benito Juárez · 09DPR0000X"></div>
+    <div><label for="g-docente">Maestra o maestro</label><input id="g-docente" type="text"></div>
+    <div><label for="g-grupo">Grupo</label><input id="g-grupo" type="text" placeholder="Ej.: «B», 28 alumnos"></div>
+    <div><label for="g-dur">Duración de cada sesión</label><select id="g-dur"><option>45</option><option selected>50</option><option>60</option></select></div>
+  </div>
+  <p class="g-error" id="g-error" role="alert" hidden></p>
+  <p class="g-acc"><button type="submit" class="dl-pildora grande">Generar mi planeación <span aria-hidden="true">→</span></button></p>
+</form>
+
+<div id="g-resultado" hidden>
+  <div class="g-acc no-imprimir">
+    <button type="button" class="dl-pildora" id="g-word">Descargar en Word</button>
+    <button type="button" class="dl-sec-btn" id="g-copiar">Copiar</button>
+    <button type="button" class="dl-sec-btn" id="g-pdf">Guardar en PDF</button>
+  </div>
+  <p class="estado ok no-imprimir" id="g-estado" role="status" aria-live="polite"></p>
+  <p class="aviso no-imprimir" id="g-aviso-gratis" hidden>Llevas varias planeaciones generadas. El generador sigue siendo gratis; si te está ahorrando trabajo, la versión con IA (abajo) es la forma de apoyarnos.</p>
+  <div class="g-tablawrap"><article id="g-doc"></article></div>
+  <div class="g-oferta no-imprimir">
+    <h3>¿Quieres que se adapte a tu grupo y a tu comunidad?</h3>
+    <p>Estamos preparando la versión con IA: redactará las actividades a partir de tu proyecto, tu grupo y tu programa analítico. Aún no está disponible. Precio de lanzamiento previsto: 99 MXN (pago único).</p>
+    <p class="g-acc"><a class="dl-pildora" href="/mexico/planeacion-didactica/preventa/" data-comprar>Comprar en preventa · 99 MXN</a></p>
+    <p class="g-cuenta">En la preventa no se cobra nada ni se piden datos de pago.</p>
+  </div>
+</div>
+</section>
+</main>
+<footer class="dl-pie">
+  <div class="dl-in">
+    <div class="dl-pie-cols">
+      <div class="dl-pie-marca"><a class="dl-logo" href="/"><svg class="dl-logo-ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="#2563eb"/><path d="M9 7.5h7l3 3V20.5H9z" fill="#fff"/><path d="M11.4 14.6l2 2 3.6-3.6" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Docente <b>Listo</b></span></a>
+        <p>Formatos gratis de planificación docente para México, Perú y Argentina.</p></div>
+      <div><h2>Herramientas gratis</h2><ul><li><a href="/mexico/planeacion-didactica/generador/">Generador de planeación NEM (México)</a></li><li><a href="/mexico/planeacion-didactica/">Formato libre NEM (México)</a></li><li><a href="/peru/sesion-de-aprendizaje/">Sesión de aprendizaje (Perú)</a></li><li><a href="/argentina/secuencia-didactica/">Secuencia didáctica (Argentina)</a></li></ul></div>
+      <div><h2>Planeación por grado</h2><ul><li><a href="/mexico/planeacion-didactica/1-grado/">1.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/2-grado/">2.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/3-grado/">3.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/4-grado/">4.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/5-grado/">5.º de primaria</a></li><li><a href="/mexico/planeacion-didactica/6-grado/">6.º de primaria</a></li></ul></div>
+      <div><h2>Docente Listo</h2><ul><li><a href="/mexico/planeacion-didactica/#lista">Lista de espera</a></li><li><a href="/mexico/planeacion-didactica/#ejemplo">Ejemplo completo</a></li><li><a href="/mexico/planeacion-didactica/#preguntas">Preguntas frecuentes</a></li><li><a href="/">Todos los países</a></li></ul></div>
+      <div><h2>Legal</h2><ul><li><a href="https://operadoradigital.es/aviso-legal.html">Aviso legal</a></li><li><a href="https://operadoradigital.es/privacidad.html#lista-de-espera">Privacidad</a></li></ul></div>
+    </div>
+    <div class="dl-pie-baja">
+      <p>© 2026 Docente Listo · un proyecto de <a href="https://operadoradigital.es/">Operadora Digital</a></p>
+      <p>Herramienta independiente, no oficial. Revisa siempre el resultado con las indicaciones de tu escuela y tu autoridad educativa.</p>
+    </div>
+  </div>
+</footer>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
