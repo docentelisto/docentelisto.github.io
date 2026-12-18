@@ -129,7 +129,7 @@
       '<li>Ofrecer la información en varios formatos (oral, escrita, con imágenes u objetos) y en la lengua de la comunidad cuando haga falta.</li>' +
       '<li>Permitir distintas formas de participar y de entregar el producto (dibujo, texto, exposición oral, maqueta), con roles a elegir dentro del equipo.</li>' +
       '<li>Prever apoyos concretos (pareja de apoyo, tarjetas con palabras clave, más tiempo) describiendo el apoyo, no a la persona.</li></ul>';
-    h += '<p class="d-aviso">Planeación generada con Docente Listo (docentelisto.github.io), herramienta independiente y no oficial. El contenido y los PDA son texto literal del Programa de Estudio para la Educación Primaria: Programa Sintético de la ' + NFASE[f].split(' (')[0] + ' (SEP, 2024, ' + esc(FUENTE[f]) + '). Contextualízala con el programa analítico de tu escuela.</p>';
+    h += '<p class="d-aviso">Planeación generada con Docente Listo (docentelisto.github.io), herramienta independiente y no oficial. El contenido y los PDA son texto literal del Programa de Estudio para la Educación Primaria: Programa Sintético de la ' + NFASE[f].split(' (')[0] + ' (SEP, 2024, ' + esc(FUENTE[f]) + '), establecido por el Acuerdo 08/08/23 publicado en el Diario Oficial de la Federación el 15/08/2023. Contextualízala con el programa analítico de tu escuela.</p>';
     $('#g-doc').innerHTML = h;
     $('#g-resultado').hidden = false;
     $('#g-resultado').scrollIntoView({ behavior: 'smooth', block: 'start' });
